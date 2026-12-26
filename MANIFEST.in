@@ -1,0 +1,5 @@
+include .clang-format
+include src/jetjson/*.h
+recursive-include tests *.py
+recursive-include tools *.py
+include benchmarks/*.py benchmarks/*.txt benchmarks/*.md benchmarks/*.json

@@ -1,0 +1,2304 @@
+{
+ "block": 3,
+ "seed": 196613,
+ "versions": {
+  "jetjson": "0.1.4",
+  "json": "3.12.14",
+  "msgspec": "0.23.0",
+  "orjson": "3.13.0",
+  "ujson": "6.1.0",
+  "pydantic-core": "2.50.5",
+  "jiter": "0.21.0",
+  "python-rapidjson": "1.26",
+  "yyjson": "4.0.6",
+  "pyyjson": "0.2.0",
+  "pysimdjson": "8.0.0",
+  "cysimdjson": "26.27",
+  "yapic.json": "1.9.5"
+ },
+ "system": {
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "binary_sha256": "2b297a2cb1d3dbcbdf61a5fb0945a857936ed718433235c91bc50bcfa989c60c"
+ },
+ "cpu": 4,
+ "inputs": {
+  "apache_builds": "f8e3422ac7d3c3550674afcb37e979e4e9bbeccffdb66933423495d55b6f5c74",
+  "canada": "f83b3b354030d5dd58740c68ac4fecef64cb730a0d12a90362a7f23077f50d78",
+  "citm_catalog": "a73e7a883f6ea8de113dff59702975e60119b4b58d451d518a929f31c92e2059",
+  "github_events": "c9eebb2cf2d46649059e9d48700919bacb3e8e0fb58452065a1a9de7778fd22e",
+  "google_maps_api_compact_response": "7a7bc19562edb7f7fda4daabd9648600b8b2158f6294bac657680933ca8b8834",
+  "google_maps_api_response": "5d65343aa0ac05be6c1f4ed1d0147ed5bf3f1529fda54fca0e3e752fa418cbbd",
+  "gsoc-2018": "72f1ef4898d88049da856c2ab8f4ec3e2c968ce209b2bbfd16cef842eb2e185f",
+  "instruments": "f3069235d4e2695d36c0c7735a435a7abb279fc4d64bbcf4ed9f888b8da1fdb9",
+  "marine_ik": "61590a397542ae274ccd8a47ba9f64e7c9216a223a5e7e702dea5b2375411d62",
+  "mesh": "45bc8bf429340a874a7af8ea7056d60497402f80f55dba1e6ecc4ca8f1e46aff",
+  "mesh.pretty": "b08b8b1881b131f82f8a6b8f8b0226235488154d7363cc8302153e724776ae8e",
+  "numbers": "82e9ddfe00963110ed8a0704e7df4d1ad1af9c0f336d1b24431ebc63cf430a2b",
+  "random": "61a3544f2bc987b7378c66a9025b1f23eb5456d4f0443595c06d6fc20f3b0a68",
+  "repeat": "d43b56b4c1ed2712cae6db4bd0572e97d340c1511721028d8ba530508c5f9ce5",
+  "semanticscholar-corpus": "fd3a31c604da2529c51f0124fa74e186781185d3f4aeb49c0af2f740ffb63db3",
+  "tree-pretty": "2ad825c7b90213ea4c0793565ae747b8c9ece26e44d51d9702bfc0e5869f454e",
+  "twitter": "30721e496a8d73cfc50658923c34eb2c0fbe15ee6835005e43ee624d8dedf200",
+  "twitter_api_compact_response": "30db7da125b47694fe51af75ccc4e30f6daeabcecb04f40fb191350a948b47a6",
+  "twitter_api_response": "6a3e429f558a6a8517b94b4e84830ff2901176c1c5724db98e72248eedcc6ea5",
+  "twitter_timeline": "ed697fa6a99dfd15f48244a209aab8f42e992489256f76a8c4f73102ecd52dcc",
+  "twitterescaped": "2a288b5af4691c55b6f40fa534225b3e08b8d8b7f7ca4ed29bc5c7c81566ed4a",
+  "update-center": "e7b6a037bfdb5abdf122fa3445ddfacea78522a23df31c4799884c4ebf4c01fa",
+  "adversarial": "cd84e612a9ecb01cd71ffee2a430a12a1a5130e178a5fb1dbafd1233bea4c6f8",
+  "demo": "f024464b6984aecbfdf8210fb57df762aecabce2a2e1cb2e864a4f8d3037a950",
+  "flatadversarial": "7424ce1262dca9bcde4a2fd1244eacd0e71bb772dddb4422a20531b3f4bba1ef",
+  "smalldemo": "4908ad36fe7cf14b0583c8ccf427aa113bf86d6c9e3e670e7af07e21a55a5322",
+  "truenull": "7a797f732eaa59af1bedb755a71dfe7b493a5fd0457bf6823e8b75ac4aae1a25",
+  "che-1.geo": "0d4048bd696e4449218ac66bf5325a06f59b9b2b215159bb1316f8d985d7c344",
+  "che-2.geo": "7ef425b4d015204801666ef8b15662519e17aa6d28c35f44cefc103fe730533e",
+  "che-3.geo": "4b57e4fa2d8cdc28abc985f70f1f2061b1d6d64c45f2b62d7be2960c31ee663b",
+  "botocore/_retry": "f58916e55f85306ce3f33c075f53daca2b7569168a8db6aa2ad2aa99e3e97d75",
+  "botocore/endpoints": "e30cfe174f7c816e7d87508862ed5c09328b83af31f3c830b395dd2e6aa991b1",
+  "botocore/partitions": "07d5db25c3a87e8baf8c7382ffeac05a76287170d7c2f6381fbb317de33f83ee",
+  "botocore/sdk-default-configuration": "2e599d7aa4a4d0740028c0863603ec14ed4ae9d25741d8f3abc01ddf046cee0f",
+  "schema/draft201909": "7b761b3e121f0a0ca1ea2a0b8e2cc856bcf801604b8268d71bacaa202bc0c13b",
+  "schema/draft202012": "41da76f5afb7ce062d248f762463a92f7ca47e4e0f905b224ba6afeef91ded0f",
+  "schema/draft3": "2cf75f64436fb5be374a2eaa27ab8b7e1fd651c9b46daea6c67b02fd64e2458b",
+  "schema/draft4": "e1489d0b4755f02793302591d3fcb8f07b6893a82a94f24895f8e4edf11b82e2",
+  "schema/draft6": "c29dfce9f54835c3a06c03b3c5d5ec0eda77706568f9c4df7cfbc7566a51006d",
+  "schema/draft7": "3d5392088261606c559b603f385329c9f1ab45b5d667eb990687453b055d405e",
+  "pycountry/iso15924": "674d3dc8b18a3b999af7196f779428a465e5fb0af414d071957d10348bc9817e",
+  "pycountry/iso3166-1": "f01b812b57fba9f31ff621bf33e7c7570a01964dbeb5be2167e94decf538c89f",
+  "pycountry/iso3166-2": "4dddd6dc5ea7cc7dba1ee289c659c94c61d45813f0e5f797363de28bf3e8e29a",
+  "pycountry/iso3166-3": "eb92d1cce3e352559f610e60e2acb23687eb1cf07b23675fb112863a5741a6fa",
+  "pycountry/iso4217": "c9c37b426317809a6ffe067da3a334a3150f42494fae91823557afb7bd1a4135",
+  "pycountry/iso639-3": "9636ce5266053867627140ce5ada1f9aa897ca07a7501302c1b14b8d1147cdda",
+  "pycountry/iso639-5": "12cc06ff3ed95eb809174a686cb2ae73315f3cb16582cf6fe4267ce7a2ad6198",
+  "vega/anscombe": "8d7e41be7499509836485a0a2104a07b1d85ed96e4ef9eb32c437128c429040b",
+  "vega/barley": "800faf5a0524e2145822a72af7821e153b80ad3433631f4bd30100b24c9fa2bc",
+  "vega/burtin": "443a3c2dc37f86dc26259e5ab1b4719180ccc811260f390b15518f05bbbbaf24",
+  "vega/cars": "f686a53678b21f4231e2f6a5ba7ce5761d9d39204fccdea1caa29fb8c460e319",
+  "vega/crimea": "92e4928821e7665d7bca4cc21e0fa86e80417d5c08faadbe316ee8933e2b5459",
+  "vega/driving": "25a7e2d987372c77db93a85b68ffc58c20be09870378478b2faa4d9209910c15",
+  "vega/iris": "aade78d96082ffb9512b237eeeee6e805edc6db0b16947d27ad23c53b8266ce1",
+  "vega/ohlc": "a0ad3ef04c1bb5ac98c564f87fdb79f095ad109a20e569719b2e19bea5e4a7c9",
+  "vega/wheat": "f81aca0a91d8f60ea04526d03d7e878fce3dd01847e02e409cab63776b9a41b4",
+  "vega/dataset_info": "339ad2d8f8ffb5a5250673d5914d3bbfae3399c5f4f4ed7fdc98293f96fa29e6",
+  "vega/datasets": "e09baf0bd5c2604ba2b1f6ca4aa46e013ba82125f23c1845f9157df3d28d09f6",
+  "vega/local_datasets": "57e08a6aaa25f5ef694609bd4499acb9744cfd6656cf2cf934804ed27e1229b8"
+ },
+ "bytes": 27083939,
+ "scripts": {
+  "isolated.py": "22c7277e8b7c277aa28aad1cfb05ade6c93f0429c72cf439151d224824ad338c",
+  "first_pass.py": "7a683a8eb970ad9cd9c5c083f3672d4bb2df01519629790de32e719e121fc81e",
+  "run.py": "622e0c7264e8d0e974f8f61491cdea36499505a3bfbbd77c82831a1d987e6555",
+  "cases.py": "5e7897fba2cb5e042b1f639d2721afe864422205f72c14aca8f3d491dd818b8e"
+ },
+ "trials": [
+  {
+   "documents": [
+    "botocore/_retry",
+    "vega/datasets",
+    "repeat",
+    "truenull",
+    "vega/wheat",
+    "mesh",
+    "flatadversarial",
+    "schema/draft4",
+    "schema/draft201909",
+    "mesh.pretty",
+    "smalldemo",
+    "pycountry/iso4217",
+    "instruments",
+    "semanticscholar-corpus",
+    "demo",
+    "twitter_api_response",
+    "botocore/partitions",
+    "schema/draft7",
+    "vega/cars",
+    "vega/iris",
+    "botocore/endpoints",
+    "vega/crimea",
+    "adversarial",
+    "botocore/sdk-default-configuration",
+    "twitter_timeline",
+    "pycountry/iso3166-3",
+    "schema/draft6",
+    "twitterescaped",
+    "che-1.geo",
+    "gsoc-2018",
+    "apache_builds",
+    "google_maps_api_response",
+    "vega/barley",
+    "random",
+    "pycountry/iso3166-2",
+    "vega/anscombe",
+    "pycountry/iso3166-1",
+    "vega/driving",
+    "pycountry/iso639-3",
+    "pycountry/iso639-5",
+    "tree-pretty",
+    "twitter_api_compact_response",
+    "google_maps_api_compact_response",
+    "pycountry/iso15924",
+    "che-3.geo",
+    "schema/draft3",
+    "twitter",
+    "vega/burtin",
+    "marine_ik",
+    "update-center",
+    "schema/draft202012",
+    "canada",
+    "vega/dataset_info",
+    "vega/ohlc",
+    "che-2.geo",
+    "vega/local_datasets",
+    "numbers",
+    "github_events",
+    "citm_catalog"
+   ],
+   "hash_seed": "1766123273",
+   "decoders": [
+    "python-rapidjson",
+    "jiter",
+    "pydantic-core",
+    "pyyjson",
+    "ujson",
+    "json",
+    "msgspec",
+    "jetjson",
+    "pysimdjson",
+    "yapic.json",
+    "cysimdjson",
+    "orjson"
+   ],
+   "modes": [
+    "retain",
+    "release"
+   ],
+   "samples_ns": {
+    "retain": {
+     "python-rapidjson": {
+      "wall": 532731601,
+      "cpu": 532644017
+     },
+     "jiter": {
+      "wall": 290476410,
+      "cpu": 290421926
+     },
+     "pydantic-core": {
+      "wall": 338535651,
+      "cpu": 338481164
+     },
+     "pyyjson": {
+      "wall": 307190807,
+      "cpu": 307105633
+     },
+     "ujson": {
+      "wall": 209379207,
+      "cpu": 209335149
+     },
+     "json": {
+      "wall": 442386136,
+      "cpu": 442191074
+     },
+     "msgspec": {
+      "wall": 207406313,
+      "cpu": 207355434
+     },
+     "jetjson": {
+      "wall": 322804795,
+      "cpu": 294656998
+     },
+     "pysimdjson": {
+      "wall": 276490049,
+      "cpu": 276457421
+     },
+     "yapic.json": {
+      "wall": 280835552,
+      "cpu": 280738079
+     },
+     "cysimdjson": {
+      "wall": 272536649,
+      "cpu": 272476719
+     },
+     "orjson": {
+      "wall": 245432466,
+      "cpu": 245378882
+     }
+    },
+    "release": {
+     "python-rapidjson": {
+      "wall": 313467085,
+      "cpu": 313431232
+     },
+     "jiter": {
+      "wall": 359319546,
+      "cpu": 342881174
+     },
+     "pydantic-core": {
+      "wall": 276685735,
+      "cpu": 276647283
+     },
+     "pyyjson": {
+      "wall": 296030613,
+      "cpu": 295978735
+     },
+     "ujson": {
+      "wall": 173188059,
+      "cpu": 173154605
+     },
+     "json": {
+      "wall": 336124927,
+      "cpu": 336061346
+     },
+     "msgspec": {
+      "wall": 157850097,
+      "cpu": 157810814
+     },
+     "jetjson": {
+      "wall": 111887152,
+      "cpu": 111840255
+     },
+     "pysimdjson": {
+      "wall": 193364971,
+      "cpu": 193345482
+     },
+     "yapic.json": {
+      "wall": 174933404,
+      "cpu": 174865062
+     },
+     "cysimdjson": {
+      "wall": 233107579,
+      "cpu": 233066516
+     },
+     "orjson": {
+      "wall": 185313063,
+      "cpu": 185275476
+     }
+    }
+   }
+  },
+  {
+   "documents": [
+    "google_maps_api_response",
+    "twitter_api_compact_response",
+    "schema/draft3",
+    "vega/cars",
+    "flatadversarial",
+    "vega/anscombe",
+    "vega/dataset_info",
+    "vega/iris",
+    "smalldemo",
+    "update-center",
+    "schema/draft4",
+    "che-1.geo",
+    "twitter_api_response",
+    "botocore/endpoints",
+    "mesh",
+    "truenull",
+    "apache_builds",
+    "schema/draft7",
+    "vega/burtin",
+    "random",
+    "demo",
+    "schema/draft201909",
+    "vega/barley",
+    "vega/driving",
+    "google_maps_api_compact_response",
+    "github_events",
+    "twitter",
+    "canada",
+    "twitterescaped",
+    "pycountry/iso15924",
+    "vega/crimea",
+    "pycountry/iso3166-2",
+    "vega/local_datasets",
+    "vega/wheat",
+    "pycountry/iso639-5",
+    "botocore/sdk-default-configuration",
+    "botocore/partitions",
+    "botocore/_retry",
+    "tree-pretty",
+    "vega/ohlc",
+    "adversarial",
+    "pycountry/iso3166-1",
+    "schema/draft6",
+    "repeat",
+    "mesh.pretty",
+    "schema/draft202012",
+    "citm_catalog",
+    "vega/datasets",
+    "semanticscholar-corpus",
+    "che-3.geo",
+    "numbers",
+    "che-2.geo",
+    "instruments",
+    "pycountry/iso639-3",
+    "pycountry/iso4217",
+    "twitter_timeline",
+    "marine_ik",
+    "gsoc-2018",
+    "pycountry/iso3166-3"
+   ],
+   "hash_seed": "3971699599",
+   "decoders": [
+    "ujson",
+    "pydantic-core",
+    "msgspec",
+    "python-rapidjson",
+    "pysimdjson",
+    "jiter",
+    "cysimdjson",
+    "pyyjson",
+    "orjson",
+    "json",
+    "yapic.json",
+    "jetjson"
+   ],
+   "modes": [
+    "release",
+    "retain"
+   ],
+   "samples_ns": {
+    "release": {
+     "ujson": {
+      "wall": 239856716,
+      "cpu": 239821191
+     },
+     "pydantic-core": {
+      "wall": 324410227,
+      "cpu": 324373345
+     },
+     "msgspec": {
+      "wall": 189536039,
+      "cpu": 189460992
+     },
+     "python-rapidjson": {
+      "wall": 355842987,
+      "cpu": 355791931
+     },
+     "pysimdjson": {
+      "wall": 178090369,
+      "cpu": 178050875
+     },
+     "jiter": {
+      "wall": 296041517,
+      "cpu": 283524343
+     },
+     "cysimdjson": {
+      "wall": 257180043,
+      "cpu": 257123405
+     },
+     "pyyjson": {
+      "wall": 237925068,
+      "cpu": 237882747
+     },
+     "orjson": {
+      "wall": 576815282,
+      "cpu": 524991547
+     },
+     "json": {
+      "wall": 573724046,
+      "cpu": 573442869
+     },
+     "yapic.json": {
+      "wall": 207044308,
+      "cpu": 206996943
+     },
+     "jetjson": {
+      "wall": 132619066,
+      "cpu": 132584562
+     }
+    },
+    "retain": {
+     "ujson": {
+      "wall": 357756411,
+      "cpu": 357690415
+     },
+     "pydantic-core": {
+      "wall": 285993915,
+      "cpu": 285948414
+     },
+     "msgspec": {
+      "wall": 153150341,
+      "cpu": 153105429
+     },
+     "python-rapidjson": {
+      "wall": 434307961,
+      "cpu": 430590904
+     },
+     "pysimdjson": {
+      "wall": 268389507,
+      "cpu": 268328458
+     },
+     "jiter": {
+      "wall": 211110389,
+      "cpu": 211064414
+     },
+     "cysimdjson": {
+      "wall": 235147093,
+      "cpu": 235111358
+     },
+     "pyyjson": {
+      "wall": 195978554,
+      "cpu": 195909954
+     },
+     "orjson": {
+      "wall": 173050998,
+      "cpu": 172993477
+     },
+     "json": {
+      "wall": 377887218,
+      "cpu": 377849584
+     },
+     "yapic.json": {
+      "wall": 240003137,
+      "cpu": 239470741
+     },
+     "jetjson": {
+      "wall": 147513944,
+      "cpu": 147483532
+     }
+    }
+   }
+  },
+  {
+   "documents": [
+    "citm_catalog",
+    "gsoc-2018",
+    "vega/driving",
+    "vega/local_datasets",
+    "schema/draft201909",
+    "schema/draft6",
+    "marine_ik",
+    "update-center",
+    "twitter_api_response",
+    "schema/draft4",
+    "instruments",
+    "google_maps_api_compact_response",
+    "google_maps_api_response",
+    "twitter",
+    "vega/burtin",
+    "vega/barley",
+    "twitter_timeline",
+    "github_events",
+    "truenull",
+    "botocore/_retry",
+    "pycountry/iso15924",
+    "pycountry/iso639-5",
+    "canada",
+    "twitterescaped",
+    "flatadversarial",
+    "pycountry/iso3166-1",
+    "mesh",
+    "mesh.pretty",
+    "botocore/partitions",
+    "vega/iris",
+    "vega/wheat",
+    "botocore/endpoints",
+    "apache_builds",
+    "twitter_api_compact_response",
+    "random",
+    "vega/dataset_info",
+    "schema/draft3",
+    "pycountry/iso3166-2",
+    "che-2.geo",
+    "botocore/sdk-default-configuration",
+    "pycountry/iso3166-3",
+    "vega/crimea",
+    "vega/ohlc",
+    "adversarial",
+    "schema/draft202012",
+    "che-1.geo",
+    "vega/cars",
+    "pycountry/iso639-3",
+    "tree-pretty",
+    "schema/draft7",
+    "numbers",
+    "che-3.geo",
+    "vega/datasets",
+    "semanticscholar-corpus",
+    "pycountry/iso4217",
+    "repeat",
+    "demo",
+    "vega/anscombe",
+    "smalldemo"
+   ],
+   "hash_seed": "2785473640",
+   "decoders": [
+    "cysimdjson",
+    "pysimdjson",
+    "orjson",
+    "msgspec",
+    "yapic.json",
+    "ujson",
+    "jetjson",
+    "pydantic-core",
+    "json",
+    "python-rapidjson",
+    "pyyjson",
+    "jiter"
+   ],
+   "modes": [
+    "retain",
+    "release"
+   ],
+   "samples_ns": {
+    "retain": {
+     "cysimdjson": {
+      "wall": 374165689,
+      "cpu": 374129859
+     },
+     "pysimdjson": {
+      "wall": 241218631,
+      "cpu": 241176115
+     },
+     "orjson": {
+      "wall": 240486339,
+      "cpu": 240288714
+     },
+     "msgspec": {
+      "wall": 370095523,
+      "cpu": 342222481
+     },
+     "yapic.json": {
+      "wall": 350686910,
+      "cpu": 350605019
+     },
+     "ujson": {
+      "wall": 253667069,
+      "cpu": 253630917
+     },
+     "jetjson": {
+      "wall": 114059364,
+      "cpu": 114025244
+     },
+     "pydantic-core": {
+      "wall": 215489195,
+      "cpu": 215449224
+     },
+     "json": {
+      "wall": 487221252,
+      "cpu": 482148171
+     },
+     "python-rapidjson": {
+      "wall": 375948419,
+      "cpu": 375686388
+     },
+     "pyyjson": {
+      "wall": 295095314,
+      "cpu": 295030614
+     },
+     "jiter": {
+      "wall": 341392979,
+      "cpu": 326630139
+     }
+    },
+    "release": {
+     "cysimdjson": {
+      "wall": 194636515,
+      "cpu": 194604458
+     },
+     "pysimdjson": {
+      "wall": 179460312,
+      "cpu": 179439834
+     },
+     "orjson": {
+      "wall": 328465966,
+      "cpu": 312209977
+     },
+     "msgspec": {
+      "wall": 155054916,
+      "cpu": 155024244
+     },
+     "yapic.json": {
+      "wall": 171960310,
+      "cpu": 171940495
+     },
+     "ujson": {
+      "wall": 229986202,
+      "cpu": 229931513
+     },
+     "jetjson": {
+      "wall": 169252716,
+      "cpu": 169217156
+     },
+     "pydantic-core": {
+      "wall": 354669138,
+      "cpu": 354619241
+     },
+     "json": {
+      "wall": 481380424,
+      "cpu": 459636929
+     },
+     "python-rapidjson": {
+      "wall": 479837818,
+      "cpu": 479808738
+     },
+     "pyyjson": {
+      "wall": 498673903,
+      "cpu": 476460070
+     },
+     "jiter": {
+      "wall": 176598558,
+      "cpu": 176547626
+     }
+    }
+   }
+  },
+  {
+   "documents": [
+    "botocore/endpoints",
+    "botocore/sdk-default-configuration",
+    "che-2.geo",
+    "marine_ik",
+    "pycountry/iso3166-3",
+    "google_maps_api_response",
+    "botocore/_retry",
+    "pycountry/iso3166-1",
+    "twitter_api_response",
+    "canada",
+    "vega/ohlc",
+    "vega/iris",
+    "vega/driving",
+    "vega/crimea",
+    "botocore/partitions",
+    "schema/draft4",
+    "schema/draft6",
+    "instruments",
+    "github_events",
+    "vega/dataset_info",
+    "google_maps_api_compact_response",
+    "numbers",
+    "twitter_timeline",
+    "adversarial",
+    "schema/draft202012",
+    "pycountry/iso639-3",
+    "vega/anscombe",
+    "vega/burtin",
+    "update-center",
+    "pycountry/iso3166-2",
+    "schema/draft201909",
+    "pycountry/iso15924",
+    "flatadversarial",
+    "pycountry/iso4217",
+    "twitterescaped",
+    "twitter_api_compact_response",
+    "tree-pretty",
+    "smalldemo",
+    "truenull",
+    "vega/wheat",
+    "schema/draft7",
+    "demo",
+    "che-3.geo",
+    "mesh.pretty",
+    "apache_builds",
+    "semanticscholar-corpus",
+    "repeat",
+    "vega/datasets",
+    "vega/barley",
+    "pycountry/iso639-5",
+    "random",
+    "mesh",
+    "citm_catalog",
+    "gsoc-2018",
+    "twitter",
+    "vega/cars",
+    "schema/draft3",
+    "che-1.geo",
+    "vega/local_datasets"
+   ],
+   "hash_seed": "140676832",
+   "decoders": [
+    "pydantic-core",
+    "python-rapidjson",
+    "ujson",
+    "jiter",
+    "msgspec",
+    "pyyjson",
+    "pysimdjson",
+    "json",
+    "cysimdjson",
+    "jetjson",
+    "orjson",
+    "yapic.json"
+   ],
+   "modes": [
+    "release",
+    "retain"
+   ],
+   "samples_ns": {
+    "release": {
+     "pydantic-core": {
+      "wall": 232378044,
+      "cpu": 231853657
+     },
+     "python-rapidjson": {
+      "wall": 294100341,
+      "cpu": 294058702
+     },
+     "ujson": {
+      "wall": 177520669,
+      "cpu": 177488341
+     },
+     "jiter": {
+      "wall": 160721301,
+      "cpu": 160690554
+     },
+     "msgspec": {
+      "wall": 141373440,
+      "cpu": 141229208
+     },
+     "pyyjson": {
+      "wall": 331778244,
+      "cpu": 306023580
+     },
+     "pysimdjson": {
+      "wall": 179340310,
+      "cpu": 179322129
+     },
+     "json": {
+      "wall": 341817193,
+      "cpu": 341764427
+     },
+     "cysimdjson": {
+      "wall": 277967753,
+      "cpu": 267079406
+     },
+     "jetjson": {
+      "wall": 150793817,
+      "cpu": 150764287
+     },
+     "orjson": {
+      "wall": 196844093,
+      "cpu": 196788176
+     },
+     "yapic.json": {
+      "wall": 185649532,
+      "cpu": 185594550
+     }
+    },
+    "retain": {
+     "pydantic-core": {
+      "wall": 372770921,
+      "cpu": 349894314
+     },
+     "python-rapidjson": {
+      "wall": 387398633,
+      "cpu": 387328198
+     },
+     "ujson": {
+      "wall": 178471257,
+      "cpu": 178410428
+     },
+     "jiter": {
+      "wall": 227885939,
+      "cpu": 218618632
+     },
+     "msgspec": {
+      "wall": 140132244,
+      "cpu": 140090400
+     },
+     "pyyjson": {
+      "wall": 179790285,
+      "cpu": 179745788
+     },
+     "pysimdjson": {
+      "wall": 296120341,
+      "cpu": 296059877
+     },
+     "json": {
+      "wall": 356701288,
+      "cpu": 356653108
+     },
+     "cysimdjson": {
+      "wall": 319645862,
+      "cpu": 319612236
+     },
+     "jetjson": {
+      "wall": 154515379,
+      "cpu": 146725996
+     },
+     "orjson": {
+      "wall": 190692124,
+      "cpu": 190629254
+     },
+     "yapic.json": {
+      "wall": 237377284,
+      "cpu": 237358749
+     }
+    }
+   }
+  },
+  {
+   "documents": [
+    "botocore/_retry",
+    "twitterescaped",
+    "repeat",
+    "vega/iris",
+    "schema/draft4",
+    "vega/driving",
+    "demo",
+    "schema/draft202012",
+    "schema/draft7",
+    "gsoc-2018",
+    "flatadversarial",
+    "canada",
+    "schema/draft6",
+    "vega/dataset_info",
+    "twitter_api_compact_response",
+    "smalldemo",
+    "vega/wheat",
+    "twitter_timeline",
+    "schema/draft3",
+    "mesh",
+    "botocore/sdk-default-configuration",
+    "che-2.geo",
+    "che-1.geo",
+    "botocore/endpoints",
+    "update-center",
+    "pycountry/iso639-3",
+    "github_events",
+    "instruments",
+    "marine_ik",
+    "mesh.pretty",
+    "truenull",
+    "schema/draft201909",
+    "pycountry/iso3166-2",
+    "pycountry/iso3166-3",
+    "numbers",
+    "citm_catalog",
+    "botocore/partitions",
+    "google_maps_api_response",
+    "tree-pretty",
+    "twitter_api_response",
+    "pycountry/iso639-5",
+    "vega/cars",
+    "vega/datasets",
+    "twitter",
+    "vega/local_datasets",
+    "adversarial",
+    "vega/anscombe",
+    "che-3.geo",
+    "vega/barley",
+    "vega/ohlc",
+    "pycountry/iso4217",
+    "apache_builds",
+    "random",
+    "pycountry/iso15924",
+    "vega/crimea",
+    "google_maps_api_compact_response",
+    "pycountry/iso3166-1",
+    "semanticscholar-corpus",
+    "vega/burtin"
+   ],
+   "hash_seed": "3312256242",
+   "decoders": [
+    "msgspec",
+    "ujson",
+    "pysimdjson",
+    "pydantic-core",
+    "cysimdjson",
+    "python-rapidjson",
+    "orjson",
+    "jiter",
+    "yapic.json",
+    "pyyjson",
+    "jetjson",
+    "json"
+   ],
+   "modes": [
+    "retain",
+    "release"
+   ],
+   "samples_ns": {
+    "retain": {
+     "msgspec": {
+      "wall": 158738832,
+      "cpu": 158700269
+     },
+     "ujson": {
+      "wall": 205110553,
+      "cpu": 205068654
+     },
+     "pysimdjson": {
+      "wall": 203683283,
+      "cpu": 203662139
+     },
+     "pydantic-core": {
+      "wall": 248566069,
+      "cpu": 248518707
+     },
+     "cysimdjson": {
+      "wall": 234129335,
+      "cpu": 234086819
+     },
+     "python-rapidjson": {
+      "wall": 310652803,
+      "cpu": 310614356
+     },
+     "orjson": {
+      "wall": 170014865,
+      "cpu": 169983964
+     },
+     "jiter": {
+      "wall": 159716261,
+      "cpu": 159674148
+     },
+     "yapic.json": {
+      "wall": 163873828,
+      "cpu": 163841266
+     },
+     "pyyjson": {
+      "wall": 265093417,
+      "cpu": 264962358
+     },
+     "jetjson": {
+      "wall": 257375713,
+      "cpu": 247528683
+     },
+     "json": {
+      "wall": 409088598,
+      "cpu": 409047822
+     }
+    },
+    "release": {
+     "msgspec": {
+      "wall": 140561660,
+      "cpu": 140529091
+     },
+     "ujson": {
+      "wall": 213012478,
+      "cpu": 212969328
+     },
+     "pysimdjson": {
+      "wall": 223422552,
+      "cpu": 223376249
+     },
+     "pydantic-core": {
+      "wall": 246649524,
+      "cpu": 246613446
+     },
+     "cysimdjson": {
+      "wall": 234645767,
+      "cpu": 234610024
+     },
+     "python-rapidjson": {
+      "wall": 314644561,
+      "cpu": 314590576
+     },
+     "orjson": {
+      "wall": 154181152,
+      "cpu": 154164118
+     },
+     "jiter": {
+      "wall": 316385169,
+      "cpu": 316345322
+     },
+     "yapic.json": {
+      "wall": 259154392,
+      "cpu": 259132774
+     },
+     "pyyjson": {
+      "wall": 232758121,
+      "cpu": 232709277
+     },
+     "jetjson": {
+      "wall": 131228720,
+      "cpu": 131194491
+     },
+     "json": {
+      "wall": 424264498,
+      "cpu": 424222486
+     }
+    }
+   }
+  },
+  {
+   "documents": [
+    "pycountry/iso639-3",
+    "vega/datasets",
+    "update-center",
+    "citm_catalog",
+    "vega/iris",
+    "twitter",
+    "vega/crimea",
+    "repeat",
+    "numbers",
+    "twitterescaped",
+    "google_maps_api_compact_response",
+    "pycountry/iso3166-1",
+    "che-3.geo",
+    "che-2.geo",
+    "google_maps_api_response",
+    "che-1.geo",
+    "truenull",
+    "botocore/partitions",
+    "vega/driving",
+    "mesh",
+    "apache_builds",
+    "semanticscholar-corpus",
+    "flatadversarial",
+    "schema/draft201909",
+    "botocore/sdk-default-configuration",
+    "pycountry/iso639-5",
+    "canada",
+    "schema/draft202012",
+    "smalldemo",
+    "pycountry/iso3166-3",
+    "pycountry/iso15924",
+    "schema/draft7",
+    "twitter_api_response",
+    "gsoc-2018",
+    "twitter_timeline",
+    "demo",
+    "marine_ik",
+    "schema/draft4",
+    "vega/wheat",
+    "pycountry/iso4217",
+    "vega/dataset_info",
+    "tree-pretty",
+    "mesh.pretty",
+    "instruments",
+    "pycountry/iso3166-2",
+    "botocore/_retry",
+    "adversarial",
+    "schema/draft3",
+    "vega/cars",
+    "botocore/endpoints",
+    "random",
+    "vega/barley",
+    "vega/anscombe",
+    "vega/ohlc",
+    "schema/draft6",
+    "vega/local_datasets",
+    "vega/burtin",
+    "twitter_api_compact_response",
+    "github_events"
+   ],
+   "hash_seed": "4284950707",
+   "decoders": [
+    "jetjson",
+    "yapic.json",
+    "json",
+    "orjson",
+    "pyyjson",
+    "cysimdjson",
+    "jiter",
+    "pysimdjson",
+    "python-rapidjson",
+    "msgspec",
+    "pydantic-core",
+    "ujson"
+   ],
+   "modes": [
+    "release",
+    "retain"
+   ],
+   "samples_ns": {
+    "release": {
+     "jetjson": {
+      "wall": 191707501,
+      "cpu": 191671135
+     },
+     "yapic.json": {
+      "wall": 196773939,
+      "cpu": 196716870
+     },
+     "json": {
+      "wall": 377636033,
+      "cpu": 377564432
+     },
+     "orjson": {
+      "wall": 162840248,
+      "cpu": 162787613
+     },
+     "pyyjson": {
+      "wall": 208655387,
+      "cpu": 208610034
+     },
+     "cysimdjson": {
+      "wall": 228921769,
+      "cpu": 228869884
+     },
+     "jiter": {
+      "wall": 211724931,
+      "cpu": 211685665
+     },
+     "pysimdjson": {
+      "wall": 148659120,
+      "cpu": 148593108
+     },
+     "python-rapidjson": {
+      "wall": 605442696,
+      "cpu": 571631483
+     },
+     "msgspec": {
+      "wall": 160822546,
+      "cpu": 160784132
+     },
+     "pydantic-core": {
+      "wall": 263591878,
+      "cpu": 263530279
+     },
+     "ujson": {
+      "wall": 340784724,
+      "cpu": 330836666
+     }
+    },
+    "retain": {
+     "jetjson": {
+      "wall": 195295768,
+      "cpu": 195176181
+     },
+     "yapic.json": {
+      "wall": 363407861,
+      "cpu": 363352661
+     },
+     "json": {
+      "wall": 557577831,
+      "cpu": 557503711
+     },
+     "orjson": {
+      "wall": 236834069,
+      "cpu": 236779681
+     },
+     "pyyjson": {
+      "wall": 426094792,
+      "cpu": 426033887
+     },
+     "cysimdjson": {
+      "wall": 325187036,
+      "cpu": 325145971
+     },
+     "jiter": {
+      "wall": 366896696,
+      "cpu": 340337533
+     },
+     "pysimdjson": {
+      "wall": 243830179,
+      "cpu": 243791558
+     },
+     "python-rapidjson": {
+      "wall": 494585611,
+      "cpu": 494528353
+     },
+     "msgspec": {
+      "wall": 153676057,
+      "cpu": 153630888
+     },
+     "pydantic-core": {
+      "wall": 278530914,
+      "cpu": 278478969
+     },
+     "ujson": {
+      "wall": 255138345,
+      "cpu": 255101006
+     }
+    }
+   }
+  },
+  {
+   "documents": [
+    "vega/dataset_info",
+    "schema/draft201909",
+    "schema/draft202012",
+    "twitter_timeline",
+    "demo",
+    "vega/barley",
+    "instruments",
+    "apache_builds",
+    "twitter",
+    "adversarial",
+    "vega/cars",
+    "repeat",
+    "vega/driving",
+    "botocore/_retry",
+    "vega/crimea",
+    "mesh",
+    "botocore/sdk-default-configuration",
+    "twitterescaped",
+    "google_maps_api_response",
+    "truenull",
+    "vega/wheat",
+    "vega/burtin",
+    "pycountry/iso3166-2",
+    "random",
+    "twitter_api_compact_response",
+    "twitter_api_response",
+    "canada",
+    "numbers",
+    "vega/ohlc",
+    "schema/draft6",
+    "pycountry/iso15924",
+    "che-3.geo",
+    "che-1.geo",
+    "flatadversarial",
+    "schema/draft4",
+    "gsoc-2018",
+    "tree-pretty",
+    "google_maps_api_compact_response",
+    "vega/anscombe",
+    "botocore/partitions",
+    "pycountry/iso639-5",
+    "botocore/endpoints",
+    "schema/draft7",
+    "smalldemo",
+    "schema/draft3",
+    "update-center",
+    "pycountry/iso639-3",
+    "semanticscholar-corpus",
+    "mesh.pretty",
+    "marine_ik",
+    "vega/datasets",
+    "pycountry/iso3166-3",
+    "github_events",
+    "che-2.geo",
+    "vega/iris",
+    "citm_catalog",
+    "vega/local_datasets",
+    "pycountry/iso3166-1",
+    "pycountry/iso4217"
+   ],
+   "hash_seed": "2838147060",
+   "decoders": [
+    "yapic.json",
+    "orjson",
+    "jetjson",
+    "cysimdjson",
+    "json",
+    "pysimdjson",
+    "pyyjson",
+    "msgspec",
+    "jiter",
+    "ujson",
+    "python-rapidjson",
+    "pydantic-core"
+   ],
+   "modes": [
+    "retain",
+    "release"
+   ],
+   "samples_ns": {
+    "retain": {
+     "yapic.json": {
+      "wall": 217531548,
+      "cpu": 217480758
+     },
+     "orjson": {
+      "wall": 171722986,
+      "cpu": 171668102
+     },
+     "jetjson": {
+      "wall": 118780946,
+      "cpu": 118740996
+     },
+     "cysimdjson": {
+      "wall": 386311352,
+      "cpu": 376704594
+     },
+     "json": {
+      "wall": 309765103,
+      "cpu": 309357302
+     },
+     "pysimdjson": {
+      "wall": 226016406,
+      "cpu": 225976759
+     },
+     "pyyjson": {
+      "wall": 258053593,
+      "cpu": 258008867
+     },
+     "msgspec": {
+      "wall": 288583788,
+      "cpu": 288500067
+     },
+     "jiter": {
+      "wall": 510867273,
+      "cpu": 449959095
+     },
+     "ujson": {
+      "wall": 225929276,
+      "cpu": 225645398
+     },
+     "python-rapidjson": {
+      "wall": 388888614,
+      "cpu": 388092917
+     },
+     "pydantic-core": {
+      "wall": 228993386,
+      "cpu": 228510000
+     }
+    },
+    "release": {
+     "yapic.json": {
+      "wall": 204706996,
+      "cpu": 204674299
+     },
+     "orjson": {
+      "wall": 501766102,
+      "cpu": 469229471
+     },
+     "jetjson": {
+      "wall": 116548036,
+      "cpu": 116237153
+     },
+     "cysimdjson": {
+      "wall": 224192740,
+      "cpu": 224154017
+     },
+     "json": {
+      "wall": 632832361,
+      "cpu": 590602749
+     },
+     "pysimdjson": {
+      "wall": 303654973,
+      "cpu": 303605894
+     },
+     "pyyjson": {
+      "wall": 211231173,
+      "cpu": 211196269
+     },
+     "msgspec": {
+      "wall": 188257232,
+      "cpu": 188177495
+     },
+     "jiter": {
+      "wall": 243168584,
+      "cpu": 243126211
+     },
+     "ujson": {
+      "wall": 208283468,
+      "cpu": 208193406
+     },
+     "python-rapidjson": {
+      "wall": 390960848,
+      "cpu": 390856960
+     },
+     "pydantic-core": {
+      "wall": 299960284,
+      "cpu": 299928542
+     }
+    }
+   }
+  },
+  {
+   "documents": [
+    "che-2.geo",
+    "botocore/partitions",
+    "apache_builds",
+    "github_events",
+    "schema/draft6",
+    "twitter_api_compact_response",
+    "che-1.geo",
+    "schema/draft202012",
+    "vega/burtin",
+    "vega/datasets",
+    "pycountry/iso3166-3",
+    "instruments",
+    "che-3.geo",
+    "truenull",
+    "pycountry/iso639-5",
+    "update-center",
+    "twitter_api_response",
+    "adversarial",
+    "vega/dataset_info",
+    "demo",
+    "schema/draft201909",
+    "vega/crimea",
+    "botocore/endpoints",
+    "canada",
+    "semanticscholar-corpus",
+    "vega/cars",
+    "schema/draft7",
+    "twitter",
+    "pycountry/iso3166-2",
+    "vega/ohlc",
+    "vega/iris",
+    "schema/draft4",
+    "vega/driving",
+    "numbers",
+    "smalldemo",
+    "pycountry/iso4217",
+    "pycountry/iso3166-1",
+    "vega/wheat",
+    "random",
+    "vega/local_datasets",
+    "vega/barley",
+    "google_maps_api_compact_response",
+    "vega/anscombe",
+    "twitterescaped",
+    "botocore/sdk-default-configuration",
+    "mesh",
+    "mesh.pretty",
+    "marine_ik",
+    "twitter_timeline",
+    "tree-pretty",
+    "repeat",
+    "gsoc-2018",
+    "flatadversarial",
+    "schema/draft3",
+    "pycountry/iso639-3",
+    "google_maps_api_response",
+    "pycountry/iso15924",
+    "citm_catalog",
+    "botocore/_retry"
+   ],
+   "hash_seed": "825139042",
+   "decoders": [
+    "jiter",
+    "pyyjson",
+    "python-rapidjson",
+    "json",
+    "pydantic-core",
+    "jetjson",
+    "ujson",
+    "yapic.json",
+    "msgspec",
+    "orjson",
+    "pysimdjson",
+    "cysimdjson"
+   ],
+   "modes": [
+    "release",
+    "retain"
+   ],
+   "samples_ns": {
+    "release": {
+     "jiter": {
+      "wall": 211744543,
+      "cpu": 211680958
+     },
+     "pyyjson": {
+      "wall": 295218961,
+      "cpu": 295175204
+     },
+     "python-rapidjson": {
+      "wall": 398803194,
+      "cpu": 398718087
+     },
+     "json": {
+      "wall": 355515033,
+      "cpu": 347082691
+     },
+     "pydantic-core": {
+      "wall": 244751103,
+      "cpu": 244713795
+     },
+     "jetjson": {
+      "wall": 156074097,
+      "cpu": 156037045
+     },
+     "ujson": {
+      "wall": 224311019,
+      "cpu": 224246448
+     },
+     "yapic.json": {
+      "wall": 180593839,
+      "cpu": 180548517
+     },
+     "msgspec": {
+      "wall": 146850447,
+      "cpu": 146804589
+     },
+     "orjson": {
+      "wall": 211821562,
+      "cpu": 211762282
+     },
+     "pysimdjson": {
+      "wall": 284350384,
+      "cpu": 284295894
+     },
+     "cysimdjson": {
+      "wall": 356836928,
+      "cpu": 356799684
+     }
+    },
+    "retain": {
+     "jiter": {
+      "wall": 487588719,
+      "cpu": 466882530
+     },
+     "pyyjson": {
+      "wall": 431707927,
+      "cpu": 431669283
+     },
+     "python-rapidjson": {
+      "wall": 377437729,
+      "cpu": 363363165
+     },
+     "json": {
+      "wall": 403717964,
+      "cpu": 403616160
+     },
+     "pydantic-core": {
+      "wall": 287047273,
+      "cpu": 287003758
+     },
+     "jetjson": {
+      "wall": 133310033,
+      "cpu": 133277490
+     },
+     "ujson": {
+      "wall": 308040822,
+      "cpu": 307969289
+     },
+     "yapic.json": {
+      "wall": 239789111,
+      "cpu": 239749685
+     },
+     "msgspec": {
+      "wall": 452197017,
+      "cpu": 384246331
+     },
+     "orjson": {
+      "wall": 235848603,
+      "cpu": 235812127
+     },
+     "pysimdjson": {
+      "wall": 305820860,
+      "cpu": 305529116
+     },
+     "cysimdjson": {
+      "wall": 301262509,
+      "cpu": 301219586
+     }
+    }
+   }
+  },
+  {
+   "documents": [
+    "semanticscholar-corpus",
+    "github_events",
+    "update-center",
+    "vega/cars",
+    "vega/anscombe",
+    "pycountry/iso3166-3",
+    "vega/ohlc",
+    "schema/draft3",
+    "numbers",
+    "botocore/endpoints",
+    "vega/local_datasets",
+    "truenull",
+    "pycountry/iso3166-1",
+    "canada",
+    "pycountry/iso4217",
+    "pycountry/iso15924",
+    "mesh.pretty",
+    "schema/draft6",
+    "schema/draft4",
+    "vega/iris",
+    "vega/wheat",
+    "che-2.geo",
+    "adversarial",
+    "schema/draft202012",
+    "vega/dataset_info",
+    "repeat",
+    "pycountry/iso639-3",
+    "vega/burtin",
+    "smalldemo",
+    "twitter_timeline",
+    "random",
+    "botocore/sdk-default-configuration",
+    "tree-pretty",
+    "marine_ik",
+    "instruments",
+    "vega/driving",
+    "pycountry/iso639-5",
+    "demo",
+    "flatadversarial",
+    "twitter",
+    "botocore/partitions",
+    "google_maps_api_response",
+    "twitterescaped",
+    "che-1.geo",
+    "botocore/_retry",
+    "twitter_api_response",
+    "pycountry/iso3166-2",
+    "che-3.geo",
+    "apache_builds",
+    "mesh",
+    "google_maps_api_compact_response",
+    "citm_catalog",
+    "schema/draft201909",
+    "vega/crimea",
+    "gsoc-2018",
+    "vega/barley",
+    "vega/datasets",
+    "schema/draft7",
+    "twitter_api_compact_response"
+   ],
+   "hash_seed": "3573055293",
+   "decoders": [
+    "pysimdjson",
+    "msgspec",
+    "cysimdjson",
+    "ujson",
+    "orjson",
+    "pydantic-core",
+    "yapic.json",
+    "python-rapidjson",
+    "jetjson",
+    "jiter",
+    "json",
+    "pyyjson"
+   ],
+   "modes": [
+    "retain",
+    "release"
+   ],
+   "samples_ns": {
+    "retain": {
+     "pysimdjson": {
+      "wall": 204758972,
+      "cpu": 204688610
+     },
+     "msgspec": {
+      "wall": 172698581,
+      "cpu": 172669857
+     },
+     "cysimdjson": {
+      "wall": 436908318,
+      "cpu": 412823345
+     },
+     "ujson": {
+      "wall": 250720067,
+      "cpu": 250668954
+     },
+     "orjson": {
+      "wall": 285073956,
+      "cpu": 285008911
+     },
+     "pydantic-core": {
+      "wall": 400774074,
+      "cpu": 383450687
+     },
+     "yapic.json": {
+      "wall": 272942149,
+      "cpu": 272908329
+     },
+     "python-rapidjson": {
+      "wall": 406648729,
+      "cpu": 406595115
+     },
+     "jetjson": {
+      "wall": 137586717,
+      "cpu": 137546759
+     },
+     "jiter": {
+      "wall": 242118756,
+      "cpu": 242082073
+     },
+     "json": {
+      "wall": 390279705,
+      "cpu": 390207819
+     },
+     "pyyjson": {
+      "wall": 302705269,
+      "cpu": 301858502
+     }
+    },
+    "release": {
+     "pysimdjson": {
+      "wall": 198882882,
+      "cpu": 198841761
+     },
+     "msgspec": {
+      "wall": 172628099,
+      "cpu": 172596088
+     },
+     "cysimdjson": {
+      "wall": 226018039,
+      "cpu": 224435979
+     },
+     "ujson": {
+      "wall": 271198245,
+      "cpu": 271144824
+     },
+     "orjson": {
+      "wall": 163715741,
+      "cpu": 163679006
+     },
+     "pydantic-core": {
+      "wall": 231023493,
+      "cpu": 230990142
+     },
+     "yapic.json": {
+      "wall": 218675029,
+      "cpu": 218608523
+     },
+     "python-rapidjson": {
+      "wall": 339653507,
+      "cpu": 339618420
+     },
+     "jetjson": {
+      "wall": 101900957,
+      "cpu": 101851405
+     },
+     "jiter": {
+      "wall": 261600352,
+      "cpu": 261553328
+     },
+     "json": {
+      "wall": 336245179,
+      "cpu": 336193447
+     },
+     "pyyjson": {
+      "wall": 357513443,
+      "cpu": 321598462
+     }
+    }
+   }
+  },
+  {
+   "documents": [
+    "vega/crimea",
+    "schema/draft202012",
+    "vega/wheat",
+    "vega/local_datasets",
+    "vega/ohlc",
+    "pycountry/iso3166-3",
+    "citm_catalog",
+    "vega/cars",
+    "tree-pretty",
+    "flatadversarial",
+    "twitter",
+    "schema/draft6",
+    "schema/draft7",
+    "botocore/_retry",
+    "twitter_api_response",
+    "twitter_api_compact_response",
+    "mesh",
+    "random",
+    "vega/iris",
+    "instruments",
+    "google_maps_api_response",
+    "marine_ik",
+    "che-2.geo",
+    "truenull",
+    "schema/draft3",
+    "vega/anscombe",
+    "che-3.geo",
+    "gsoc-2018",
+    "schema/draft201909",
+    "twitterescaped",
+    "vega/burtin",
+    "canada",
+    "pycountry/iso3166-2",
+    "pycountry/iso15924",
+    "github_events",
+    "botocore/endpoints",
+    "smalldemo",
+    "vega/barley",
+    "mesh.pretty",
+    "che-1.geo",
+    "pycountry/iso4217",
+    "botocore/partitions",
+    "schema/draft4",
+    "adversarial",
+    "pycountry/iso639-3",
+    "demo",
+    "twitter_timeline",
+    "botocore/sdk-default-configuration",
+    "update-center",
+    "apache_builds",
+    "vega/datasets",
+    "pycountry/iso3166-1",
+    "pycountry/iso639-5",
+    "google_maps_api_compact_response",
+    "repeat",
+    "vega/driving",
+    "vega/dataset_info",
+    "numbers",
+    "semanticscholar-corpus"
+   ],
+   "hash_seed": "3695057379",
+   "decoders": [
+    "json",
+    "jetjson",
+    "pyyjson",
+    "yapic.json",
+    "jiter",
+    "orjson",
+    "python-rapidjson",
+    "cysimdjson",
+    "pydantic-core",
+    "pysimdjson",
+    "ujson",
+    "msgspec"
+   ],
+   "modes": [
+    "release",
+    "retain"
+   ],
+   "samples_ns": {
+    "release": {
+     "json": {
+      "wall": 357816555,
+      "cpu": 357745997
+     },
+     "jetjson": {
+      "wall": 139315682,
+      "cpu": 139259549
+     },
+     "pyyjson": {
+      "wall": 335685148,
+      "cpu": 311924216
+     },
+     "yapic.json": {
+      "wall": 255771767,
+      "cpu": 255726824
+     },
+     "jiter": {
+      "wall": 190298103,
+      "cpu": 190250493
+     },
+     "orjson": {
+      "wall": 153648577,
+      "cpu": 153557769
+     },
+     "python-rapidjson": {
+      "wall": 662561214,
+      "cpu": 662477441
+     },
+     "cysimdjson": {
+      "wall": 203992167,
+      "cpu": 203974642
+     },
+     "pydantic-core": {
+      "wall": 297672282,
+      "cpu": 282634381
+     },
+     "pysimdjson": {
+      "wall": 174417055,
+      "cpu": 174378620
+     },
+     "ujson": {
+      "wall": 204036984,
+      "cpu": 203998237
+     },
+     "msgspec": {
+      "wall": 175624420,
+      "cpu": 175568745
+     }
+    },
+    "retain": {
+     "json": {
+      "wall": 517056229,
+      "cpu": 516991289
+     },
+     "jetjson": {
+      "wall": 165703021,
+      "cpu": 165666913
+     },
+     "pyyjson": {
+      "wall": 224456574,
+      "cpu": 224416890
+     },
+     "yapic.json": {
+      "wall": 263866238,
+      "cpu": 263819613
+     },
+     "jiter": {
+      "wall": 209792383,
+      "cpu": 209150757
+     },
+     "orjson": {
+      "wall": 220760185,
+      "cpu": 220719078
+     },
+     "python-rapidjson": {
+      "wall": 451889237,
+      "cpu": 451844036
+     },
+     "cysimdjson": {
+      "wall": 293298003,
+      "cpu": 293263385
+     },
+     "pydantic-core": {
+      "wall": 224536254,
+      "cpu": 224477632
+     },
+     "pysimdjson": {
+      "wall": 230024477,
+      "cpu": 229983519
+     },
+     "ujson": {
+      "wall": 485573682,
+      "cpu": 470814009
+     },
+     "msgspec": {
+      "wall": 206972219,
+      "cpu": 206925106
+     }
+    }
+   }
+  },
+  {
+   "documents": [
+    "che-2.geo",
+    "update-center",
+    "vega/iris",
+    "tree-pretty",
+    "canada",
+    "pycountry/iso639-5",
+    "truenull",
+    "semanticscholar-corpus",
+    "vega/datasets",
+    "schema/draft201909",
+    "vega/anscombe",
+    "mesh.pretty",
+    "smalldemo",
+    "apache_builds",
+    "schema/draft4",
+    "citm_catalog",
+    "mesh",
+    "schema/draft6",
+    "adversarial",
+    "vega/barley",
+    "numbers",
+    "vega/local_datasets",
+    "marine_ik",
+    "github_events",
+    "demo",
+    "pycountry/iso3166-1",
+    "botocore/partitions",
+    "vega/cars",
+    "vega/wheat",
+    "pycountry/iso639-3",
+    "schema/draft3",
+    "twitter_api_compact_response",
+    "instruments",
+    "random",
+    "pycountry/iso3166-2",
+    "vega/crimea",
+    "twitterescaped",
+    "che-1.geo",
+    "pycountry/iso3166-3",
+    "schema/draft202012",
+    "botocore/_retry",
+    "vega/driving",
+    "vega/dataset_info",
+    "pycountry/iso15924",
+    "twitter_api_response",
+    "flatadversarial",
+    "botocore/endpoints",
+    "repeat",
+    "botocore/sdk-default-configuration",
+    "che-3.geo",
+    "twitter_timeline",
+    "twitter",
+    "vega/ohlc",
+    "vega/burtin",
+    "pycountry/iso4217",
+    "google_maps_api_compact_response",
+    "schema/draft7",
+    "gsoc-2018",
+    "google_maps_api_response"
+   ],
+   "hash_seed": "1690093402",
+   "decoders": [
+    "orjson",
+    "cysimdjson",
+    "yapic.json",
+    "pysimdjson",
+    "jetjson",
+    "msgspec",
+    "json",
+    "ujson",
+    "pyyjson",
+    "pydantic-core",
+    "jiter",
+    "python-rapidjson"
+   ],
+   "modes": [
+    "retain",
+    "release"
+   ],
+   "samples_ns": {
+    "retain": {
+     "orjson": {
+      "wall": 228800532,
+      "cpu": 228478904
+     },
+     "cysimdjson": {
+      "wall": 425100757,
+      "cpu": 425020026
+     },
+     "yapic.json": {
+      "wall": 240087578,
+      "cpu": 240033886
+     },
+     "pysimdjson": {
+      "wall": 649083976,
+      "cpu": 614981948
+     },
+     "jetjson": {
+      "wall": 202867284,
+      "cpu": 202822784
+     },
+     "msgspec": {
+      "wall": 253218827,
+      "cpu": 253182907
+     },
+     "json": {
+      "wall": 718312134,
+      "cpu": 718244716
+     },
+     "ujson": {
+      "wall": 302493086,
+      "cpu": 302447050
+     },
+     "pyyjson": {
+      "wall": 302139697,
+      "cpu": 301991721
+     },
+     "pydantic-core": {
+      "wall": 799998701,
+      "cpu": 772530396
+     },
+     "jiter": {
+      "wall": 305977032,
+      "cpu": 305343464
+     },
+     "python-rapidjson": {
+      "wall": 608511956,
+      "cpu": 577515530
+     }
+    },
+    "release": {
+     "orjson": {
+      "wall": 224563714,
+      "cpu": 224522328
+     },
+     "cysimdjson": {
+      "wall": 251785305,
+      "cpu": 251186596
+     },
+     "yapic.json": {
+      "wall": 243203941,
+      "cpu": 243153258
+     },
+     "pysimdjson": {
+      "wall": 227959957,
+      "cpu": 227908928
+     },
+     "jetjson": {
+      "wall": 421647526,
+      "cpu": 385606220
+     },
+     "msgspec": {
+      "wall": 180646648,
+      "cpu": 180571231
+     },
+     "json": {
+      "wall": 448824802,
+      "cpu": 448779336
+     },
+     "ujson": {
+      "wall": 236705602,
+      "cpu": 236637621
+     },
+     "pyyjson": {
+      "wall": 187797317,
+      "cpu": 187780000
+     },
+     "pydantic-core": {
+      "wall": 272247839,
+      "cpu": 272203189
+     },
+     "jiter": {
+      "wall": 325973606,
+      "cpu": 306614493
+     },
+     "python-rapidjson": {
+      "wall": 426425571,
+      "cpu": 426354517
+     }
+    }
+   }
+  },
+  {
+   "documents": [
+    "numbers",
+    "vega/anscombe",
+    "pycountry/iso3166-2",
+    "google_maps_api_response",
+    "vega/local_datasets",
+    "vega/ohlc",
+    "pycountry/iso3166-1",
+    "random",
+    "google_maps_api_compact_response",
+    "twitter_api_compact_response",
+    "schema/draft4",
+    "vega/barley",
+    "pycountry/iso4217",
+    "pycountry/iso639-5",
+    "pycountry/iso15924",
+    "botocore/sdk-default-configuration",
+    "twitter_timeline",
+    "botocore/partitions",
+    "marine_ik",
+    "apache_builds",
+    "schema/draft202012",
+    "mesh.pretty",
+    "gsoc-2018",
+    "instruments",
+    "vega/cars",
+    "vega/driving",
+    "smalldemo",
+    "canada",
+    "mesh",
+    "vega/wheat",
+    "adversarial",
+    "vega/burtin",
+    "twitter_api_response",
+    "schema/draft7",
+    "twitter",
+    "vega/iris",
+    "schema/draft6",
+    "vega/crimea",
+    "pycountry/iso3166-3",
+    "che-2.geo",
+    "vega/dataset_info",
+    "schema/draft201909",
+    "twitterescaped",
+    "che-3.geo",
+    "botocore/endpoints",
+    "pycountry/iso639-3",
+    "citm_catalog",
+    "flatadversarial",
+    "vega/datasets",
+    "demo",
+    "schema/draft3",
+    "che-1.geo",
+    "botocore/_retry",
+    "semanticscholar-corpus",
+    "github_events",
+    "truenull",
+    "repeat",
+    "update-center",
+    "tree-pretty"
+   ],
+   "hash_seed": "1343392334",
+   "decoders": [
+    "pyyjson",
+    "json",
+    "jiter",
+    "jetjson",
+    "python-rapidjson",
+    "yapic.json",
+    "pydantic-core",
+    "orjson",
+    "ujson",
+    "cysimdjson",
+    "msgspec",
+    "pysimdjson"
+   ],
+   "modes": [
+    "release",
+    "retain"
+   ],
+   "samples_ns": {
+    "release": {
+     "pyyjson": {
+      "wall": 223078432,
+      "cpu": 223039758
+     },
+     "json": {
+      "wall": 583390637,
+      "cpu": 583278239
+     },
+     "jiter": {
+      "wall": 198986536,
+      "cpu": 198927489
+     },
+     "jetjson": {
+      "wall": 136685730,
+      "cpu": 136601468
+     },
+     "python-rapidjson": {
+      "wall": 424634690,
+      "cpu": 424514605
+     },
+     "yapic.json": {
+      "wall": 250224363,
+      "cpu": 237630399
+     },
+     "pydantic-core": {
+      "wall": 266410886,
+      "cpu": 266320372
+     },
+     "orjson": {
+      "wall": 221830764,
+      "cpu": 221699112
+     },
+     "ujson": {
+      "wall": 210885164,
+      "cpu": 210854953
+     },
+     "cysimdjson": {
+      "wall": 346829845,
+      "cpu": 346786708
+     },
+     "msgspec": {
+      "wall": 299493730,
+      "cpu": 299418380
+     },
+     "pysimdjson": {
+      "wall": 236459758,
+      "cpu": 236384080
+     }
+    },
+    "retain": {
+     "pyyjson": {
+      "wall": 373673496,
+      "cpu": 373584916
+     },
+     "json": {
+      "wall": 421471879,
+      "cpu": 420286297
+     },
+     "jiter": {
+      "wall": 228334479,
+      "cpu": 228137347
+     },
+     "jetjson": {
+      "wall": 131831343,
+      "cpu": 131792037
+     },
+     "python-rapidjson": {
+      "wall": 396353749,
+      "cpu": 396315544
+     },
+     "yapic.json": {
+      "wall": 197417146,
+      "cpu": 196567805
+     },
+     "pydantic-core": {
+      "wall": 218520380,
+      "cpu": 218407981
+     },
+     "orjson": {
+      "wall": 205771333,
+      "cpu": 205728641
+     },
+     "ujson": {
+      "wall": 220987961,
+      "cpu": 220897935
+     },
+     "cysimdjson": {
+      "wall": 275712255,
+      "cpu": 275662473
+     },
+     "msgspec": {
+      "wall": 171426413,
+      "cpu": 171393945
+     },
+     "pysimdjson": {
+      "wall": 212883497,
+      "cpu": 212777775
+     }
+    }
+   }
+  }
+ ]
+}

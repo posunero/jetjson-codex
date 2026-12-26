@@ -1,0 +1,94 @@
+{
+  "countryinfo": {
+    "url": "https://files.pythonhosted.org/packages/55/16/9fa55d43ae8ee969b75b3977d45f6640bb6c0e52d9912af11593e112a3cc/countryinfo-0.1.2-py3-none-any.whl",
+    "sha256": "fd518b3fd8899f6520518320ac17b67bf410c7db5044c61cb191f802bb85c34d",
+    "json_files": 504,
+    "selected": [
+      "countryinfo-0.1.2.data/data/data/jan_mayen.json",
+      "countryinfo/data/aruba.json",
+      "countryinfo-0.1.2.data/data/data/dominica.json",
+      "countryinfo-0.1.2.data/data/data/saint_kitts_and_nevis.json",
+      "countryinfo/data/belgium.json",
+      "countryinfo/data/slovakia.json",
+      "countryinfo/data/senegal.json",
+      "countryinfo/data/nigeria.json",
+      "countryinfo/data/italy.json",
+      "countryinfo/data/canada.json"
+    ]
+  },
+  "altair": {
+    "url": "https://files.pythonhosted.org/packages/aa/f3/0b6ced594e51cc95d8c1fc1640d3623770d01e4969d29c0bd09945fafefa/altair-5.5.0-py3-none-any.whl",
+    "sha256": "91a310b926508d560fe0148d02a194f38b824122641ef528113d029fcd129f8c",
+    "json_files": 2,
+    "selected": [
+      "altair/vegalite/v5/schema/vega-themes.json",
+      "altair/vegalite/v5/schema/vega-lite-schema.json"
+    ]
+  },
+  "google-api-python-client": {
+    "url": "https://files.pythonhosted.org/packages/b1/2c/758f415a19a12c3c6d06902794b0dd4c521d912a59b98ab752bba48812df/google_api_python_client-2.176.0-py3-none-any.whl",
+    "sha256": "e22239797f1d085341e12cd924591fc65c56d08e0af02549d7606092e6296510",
+    "json_files": 547,
+    "selected": [
+      "googleapiclient/discovery_cache/documents/youtubeAnalytics.v1.json",
+      "googleapiclient/discovery_cache/documents/gmailpostmastertools.v1.json",
+      "googleapiclient/discovery_cache/documents/fcm.v1.json",
+      "googleapiclient/discovery_cache/documents/secretmanager.v1beta1.json",
+      "googleapiclient/discovery_cache/documents/apigateway.v1.json",
+      "googleapiclient/discovery_cache/documents/recaptchaenterprise.v1.json",
+      "googleapiclient/discovery_cache/documents/jobs.v3.json",
+      "googleapiclient/discovery_cache/documents/drive.v3.json",
+      "googleapiclient/discovery_cache/documents/run.v2.json",
+      "googleapiclient/discovery_cache/documents/compute.alpha.json"
+    ]
+  },
+  "nbformat": {
+    "url": "https://files.pythonhosted.org/packages/a9/82/0340caa499416c78e5d8f5f05947ae4bc3cba53c9f038ab6e9ed964e22f1/nbformat-5.10.4-py3-none-any.whl",
+    "sha256": "3b48d6c8fbca4b299bf3982ea7db1af21580e4fec269ad087b9e81588891200b",
+    "json_files": 8,
+    "selected": [
+      "nbformat/v3/nbformat.v3.schema.json",
+      "nbformat/v4/nbformat.v4.0.schema.json",
+      "nbformat/v4/nbformat.v4.1.schema.json",
+      "nbformat/v4/nbformat.v4.2.schema.json",
+      "nbformat/v4/nbformat.v4.3.schema.json",
+      "nbformat/v4/nbformat.v4.4.schema.json",
+      "nbformat/v4/nbformat.v4.5.schema.json",
+      "nbformat/v4/nbformat.v4.schema.json"
+    ]
+  },
+  "plotly": {
+    "url": "https://files.pythonhosted.org/packages/95/a9/12e2dc726ba1ba775a2c6922d5d5b4488ad60bdab0888c337c194c8e6de8/plotly-6.3.0-py3-none-any.whl",
+    "sha256": "7ad806edce9d3cdd882eaebaf97c0c9e252043ed1ed3d382c3e3520ec07806d4",
+    "json_files": 14,
+    "selected": [
+      "plotly/package_data/templates/ygridoff.json",
+      "plotly/package_data/templates/xgridoff.json",
+      "plotly-6.3.0.data/data/share/jupyter/labextensions/jupyterlab-plotly/install.json",
+      "plotly/package_data/templates/presentation.json",
+      "plotly/labextension/package.json",
+      "plotly/package_data/templates/ggplot2.json",
+      "plotly/package_data/templates/plotly_white.json",
+      "plotly/package_data/templates/plotly_dark.json",
+      "plotly/package_data/templates/seaborn.json",
+      "plotly/validators/_validators.json"
+    ]
+  },
+  "bokeh": {
+    "url": "https://files.pythonhosted.org/packages/f6/a8/877f306720bc114c612579c5af36bcb359026b83d051226945499b306b1a/bokeh-3.8.2-py3-none-any.whl",
+    "sha256": "5e2c0d84f75acb25d60efb9e4d2f434a791c4639b47d685534194c4e07bd0111",
+    "json_files": 87,
+    "selected": [
+      "bokeh/_sri/0.1.0.json",
+      "bokeh/_sri/0.5.2.json",
+      "bokeh/_sri/0.9.1.json",
+      "bokeh/_sri/0.12.5.json",
+      "bokeh/_sri/1.2.0.json",
+      "bokeh/_sri/3.0.0.json",
+      "bokeh/_sri/3.4.0.json",
+      "bokeh/_sri/0.12.14.json",
+      "bokeh/_sri/2.2.0.json",
+      "bokeh/_sri/2.4.3.json"
+    ]
+  }
+}

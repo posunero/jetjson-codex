@@ -1,0 +1,12 @@
+# Optional competitors used for the CPython 3.12 run.
+msgspec==0.23.0
+orjson==3.13.0
+ujson==6.1.0
+pydantic-core==2.50.5
+jiter==0.21.0
+python-rapidjson==1.26
+yyjson==4.0.6
+pyyjson==0.2.0
+pysimdjson==8.0.0
+cysimdjson==26.27
+yapic.json==1.9.5

@@ -1,0 +1,64 @@
+{
+  "source": "jetjson-0.1.4.tar.gz",
+  "source_sha256": "26890b3dbc63c152e2fcdc287c7bc7c0137737c80c308f4aab8cf004c27a4bd3",
+  "wheels": [
+    {
+      "abi": "cp310",
+      "wheel": "jetjson-0.1.4-cp310-cp310-linux_x86_64.whl",
+      "wheel_sha256": "be93a6ed76b3fafdc66173b5a5557423bc782f701e1f2d221760f54cae1827c9",
+      "binary_sha256": "bd80c120499dfdad493c45ecf70c9520ddf3dbf0d3535191d2fc32be920d44bb"
+    },
+    {
+      "abi": "cp311",
+      "wheel": "jetjson-0.1.4-cp311-cp311-linux_x86_64.whl",
+      "wheel_sha256": "35dcf616e786598085f685b30bd2ae0791107a666f691a2a57f70a19b3c6a4eb",
+      "binary_sha256": "94fa945bf5dc310c242fb4f564b0d33d2969521849f085260c6c9ea6d371b11d"
+    },
+    {
+      "abi": "cp312",
+      "wheel": "jetjson-0.1.4-cp312-cp312-linux_x86_64.whl",
+      "wheel_sha256": "0286da25a0c575bd4dd90e7b9a4247a9266661f981e9ec53de77f94c3e190ab8",
+      "binary_sha256": "2b297a2cb1d3dbcbdf61a5fb0945a857936ed718433235c91bc50bcfa989c60c"
+    },
+    {
+      "abi": "cp313",
+      "wheel": "jetjson-0.1.4-cp313-cp313-linux_x86_64.whl",
+      "wheel_sha256": "f963f314e0ce9d14a2fedac454f85cca92e90680a63b9770e634825d47629dc6",
+      "binary_sha256": "16bd37a0c25db87ef942394783d852d86f47110eab188141d73dc2610e817f29"
+    },
+    {
+      "abi": "cp313t",
+      "wheel": "jetjson-0.1.4-cp313-cp313t-linux_x86_64.whl",
+      "wheel_sha256": "a38f701b74a29107d4270a0da45b8a2193f8837ff815078500906ca2797e3e45",
+      "binary_sha256": "332ff042b364d5203ef6a6e66502b3e99c5fa2ccd3ff9d7056cfe3898f960871"
+    },
+    {
+      "abi": "cp314",
+      "wheel": "jetjson-0.1.4-cp314-cp314-linux_x86_64.whl",
+      "wheel_sha256": "9ef7740fc654c533cf99d8382383d85a4eb6e06dd3f89fc8e75fcdd67b3822ee",
+      "binary_sha256": "acfb667d448e20edbf1136f2e677b51cd30481d8fd03c5248150c809299a7ee7"
+    },
+    {
+      "abi": "cp314t",
+      "wheel": "jetjson-0.1.4-cp314-cp314t-linux_x86_64.whl",
+      "wheel_sha256": "7dd5f18c78f6c0d6b2a794577e55561b84868e7d9bf4661801a4827c50e24c0e",
+      "binary_sha256": "f3d9c6c44426b5f133065442ebd1038e303273f096fc1f7c76919440a5255247"
+    },
+    {
+      "abi": "cp315",
+      "wheel": "jetjson-0.1.4-cp315-cp315-linux_x86_64.whl",
+      "wheel_sha256": "d72327fa624c9c899ae09e273316b554097774f1195a9902e0226c01427961d9",
+      "binary_sha256": "ff9ed02e84fba3f343d93576495c66fc52d773470e09edf175246cb5c09f6d28"
+    },
+    {
+      "abi": "cp315t",
+      "wheel": "jetjson-0.1.4-cp315-cp315t-linux_x86_64.whl",
+      "wheel_sha256": "f6cb15f53f4b44800ea4cc9f98495a64dca90ff7468e22688e98c9eab679b808",
+      "binary_sha256": "76dbca0e3bb9d5669b32c748d018d11e474d6a074931930c901a8c40b72f0148"
+    }
+  ],
+  "standard_install": {
+    "abi": "cp312",
+    "binary_sha256": "2888cce74388ab8a2e385be89e285036f29a7287006e5d412ac833b3b916fe90"
+  }
+}

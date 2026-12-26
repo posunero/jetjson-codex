@@ -1,0 +1,262 @@
+{
+  "cp312": {
+    "versions": {
+      "jetjson": "0.1.4",
+      "json": "3.12.14",
+      "msgspec": "0.23.0",
+      "orjson": "3.13.0",
+      "ujson": "6.1.0",
+      "pydantic-core": "2.50.5",
+      "jiter": "0.21.0",
+      "python-rapidjson": "1.26",
+      "yyjson": "4.0.6",
+      "pyyjson": "0.2.0",
+      "pysimdjson": "8.0.0",
+      "cysimdjson": "26.27",
+      "yapic.json": "1.9.5"
+    },
+    "system": {
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+      "cpu": "AMD EPYC 9V74 80-Core Processor",
+      "binary_sha256": "2b297a2cb1d3dbcbdf61a5fb0945a857936ed718433235c91bc50bcfa989c60c"
+    },
+    "corpus_revision": "b5cc3a8d0c029febe6dfa4185c6009948d996f439e1538b4ef61b567b7a6be9d",
+    "benchmark_sha256": {
+      "holdout.py": "fb09c7177e2833ab0d105b597650850af9baf17ee6d5b00971c28f08324972a4",
+      "inputs.json": "4eea8ac06d2f95faa1b3bc474f4126480875b45037036c3be93b0dad02ec9a61",
+      "fixtures.py": "22ee883c00f39ecbb9937e484bbfea0a2d61ec65235f99e607caf56d2e1b1fa2",
+      "selected.json": "b5cc3a8d0c029febe6dfa4185c6009948d996f439e1538b4ef61b567b7a6be9d",
+      "sources.json": "2158875d56759c840669332ca80057ab7ce6de7b47a9c32c9a7d7aafc6c05aa8",
+      "scalars.py": "0fd31de2697aacde13526aa712617005f30a70685b5acabb717100cf51314a9b",
+      "run.py": "622e0c7264e8d0e974f8f61491cdea36499505a3bfbbd77c82831a1d987e6555",
+      "cases.py": "5e7897fba2cb5e042b1f639d2721afe864422205f72c14aca8f3d491dd818b8e",
+      "requirements.txt": "45a282e0ba3dd8181f3a96156e72e0c9d8b72e6dcc8f409620e07fb49e552f4b"
+    },
+    "settings": {
+      "suite": "packages",
+      "cpu": 4,
+      "rounds": 17,
+      "target_bytes": 750000,
+      "gc": true,
+      "text": false,
+      "only": null,
+      "case": null
+    },
+    "seeds": [
+      [
+        "1234",
+        137
+      ]
+    ],
+    "summary": {
+      "packages": {
+        "cases": 22,
+        "first": 17,
+        "above_1.05": 16,
+        "within_5_percent": 2,
+        "below_0.95": 4,
+        "first_in_every_run": 17,
+        "first_by_run": [
+          17
+        ],
+        "geomean": 1.2885146512013657,
+        "geomeans_by_run": [
+          1.2885146512013657
+        ],
+        "pairwise": {
+          "json": {
+            "geomean": 4.678753935367925,
+            "qualified": 22,
+            "first": 0
+          },
+          "msgspec": {
+            "geomean": 1.6254540984318635,
+            "qualified": 22,
+            "first": 0
+          },
+          "orjson": {
+            "geomean": 1.428485135007137,
+            "qualified": 21,
+            "first": 3
+          },
+          "ujson": {
+            "geomean": 2.9707946721192737,
+            "qualified": 22,
+            "first": 0
+          },
+          "pydantic-core": {
+            "geomean": 2.343273126576855,
+            "qualified": 21,
+            "first": 0
+          },
+          "jiter": {
+            "geomean": 1.4716084803900775,
+            "qualified": 21,
+            "first": 1
+          },
+          "python-rapidjson": {
+            "geomean": 3.7635211731654943,
+            "qualified": 22,
+            "first": 0
+          },
+          "yyjson": {
+            "geomean": 1.7825397504418685,
+            "qualified": 18,
+            "first": 1
+          },
+          "pyyjson": {
+            "geomean": 1.956752966636235,
+            "qualified": 21,
+            "first": 0
+          },
+          "pysimdjson": {
+            "geomean": 2.0296482703411165,
+            "qualified": 21,
+            "first": 0
+          },
+          "cysimdjson": {
+            "geomean": 1.9710645333046015,
+            "qualified": 21,
+            "first": 0
+          },
+          "yapic.json": {
+            "geomean": 2.170444154481398,
+            "qualified": 21,
+            "first": 0
+          }
+        }
+      }
+    }
+  },
+  "cp315": {
+    "versions": {
+      "jetjson": "0.1.4",
+      "json": "3.15.2",
+      "msgspec": "0.23.0",
+      "orjson": "3.13.0",
+      "ujson": "6.1.0",
+      "pydantic-core": "2.50.5",
+      "jiter": "0.21.0",
+      "python-rapidjson": "1.26",
+      "yyjson": "4.0.6",
+      "pyyjson": "0.2.0",
+      "pysimdjson": "8.0.0",
+      "cysimdjson": "26.27",
+      "yapic.json": "1.9.5"
+    },
+    "system": {
+      "python": "3.15.2 (main, Nov 11 2026, 00:19:20) [Clang 23.1.3 ]",
+      "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+      "cpu": "AMD EPYC 9V74 80-Core Processor",
+      "binary_sha256": "ff9ed02e84fba3f343d93576495c66fc52d773470e09edf175246cb5c09f6d28"
+    },
+    "corpus_revision": "b5cc3a8d0c029febe6dfa4185c6009948d996f439e1538b4ef61b567b7a6be9d",
+    "benchmark_sha256": {
+      "holdout.py": "fb09c7177e2833ab0d105b597650850af9baf17ee6d5b00971c28f08324972a4",
+      "inputs.json": "4eea8ac06d2f95faa1b3bc474f4126480875b45037036c3be93b0dad02ec9a61",
+      "fixtures.py": "22ee883c00f39ecbb9937e484bbfea0a2d61ec65235f99e607caf56d2e1b1fa2",
+      "selected.json": "b5cc3a8d0c029febe6dfa4185c6009948d996f439e1538b4ef61b567b7a6be9d",
+      "sources.json": "2158875d56759c840669332ca80057ab7ce6de7b47a9c32c9a7d7aafc6c05aa8",
+      "scalars.py": "0fd31de2697aacde13526aa712617005f30a70685b5acabb717100cf51314a9b",
+      "run.py": "622e0c7264e8d0e974f8f61491cdea36499505a3bfbbd77c82831a1d987e6555",
+      "cases.py": "5e7897fba2cb5e042b1f639d2721afe864422205f72c14aca8f3d491dd818b8e",
+      "requirements.txt": "45a282e0ba3dd8181f3a96156e72e0c9d8b72e6dcc8f409620e07fb49e552f4b"
+    },
+    "settings": {
+      "suite": "packages",
+      "cpu": 4,
+      "rounds": 17,
+      "target_bytes": 750000,
+      "gc": true,
+      "text": false,
+      "only": null,
+      "case": null
+    },
+    "seeds": [
+      [
+        "1234",
+        137
+      ]
+    ],
+    "summary": {
+      "packages": {
+        "cases": 22,
+        "first": 16,
+        "above_1.05": 15,
+        "within_5_percent": 4,
+        "below_0.95": 3,
+        "first_in_every_run": 16,
+        "first_by_run": [
+          16
+        ],
+        "geomean": 1.2202584766760103,
+        "geomeans_by_run": [
+          1.2202584766760103
+        ],
+        "pairwise": {
+          "json": {
+            "geomean": 4.370789593387507,
+            "qualified": 22,
+            "first": 0
+          },
+          "msgspec": {
+            "geomean": 1.54193264196332,
+            "qualified": 22,
+            "first": 0
+          },
+          "orjson": {
+            "geomean": 1.3479899771714583,
+            "qualified": 21,
+            "first": 4
+          },
+          "ujson": {
+            "geomean": 2.6853238845713805,
+            "qualified": 22,
+            "first": 0
+          },
+          "pydantic-core": {
+            "geomean": 2.2118197404047937,
+            "qualified": 21,
+            "first": 0
+          },
+          "jiter": {
+            "geomean": 1.4158013961115563,
+            "qualified": 21,
+            "first": 2
+          },
+          "python-rapidjson": {
+            "geomean": 3.8002817727907496,
+            "qualified": 22,
+            "first": 0
+          },
+          "yyjson": {
+            "geomean": 1.7539807480981584,
+            "qualified": 18,
+            "first": 0
+          },
+          "pyyjson": {
+            "geomean": 1.8954554836936954,
+            "qualified": 21,
+            "first": 0
+          },
+          "pysimdjson": {
+            "geomean": 1.9695459254629075,
+            "qualified": 21,
+            "first": 0
+          },
+          "cysimdjson": {
+            "geomean": 1.8619196574091668,
+            "qualified": 21,
+            "first": 0
+          },
+          "yapic.json": {
+            "geomean": 2.085499383490626,
+            "qualified": 21,
+            "first": 0
+          }
+        }
+      }
+    }
+  }
+}

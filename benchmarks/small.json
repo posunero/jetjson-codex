@@ -1,0 +1,10 @@
+{
+  "small/adversarial.json": "cd84e612a9ecb01cd71ffee2a430a12a1a5130e178a5fb1dbafd1233bea4c6f8",
+  "small/demo.json": "f024464b6984aecbfdf8210fb57df762aecabce2a2e1cb2e864a4f8d3037a950",
+  "small/flatadversarial.json": "7424ce1262dca9bcde4a2fd1244eacd0e71bb772dddb4422a20531b3f4bba1ef",
+  "small/smalldemo.json": "4908ad36fe7cf14b0583c8ccf427aa113bf86d6c9e3e670e7af07e21a55a5322",
+  "small/truenull.json": "7a797f732eaa59af1bedb755a71dfe7b493a5fd0457bf6823e8b75ac4aae1a25",
+  "small/jsoniter_scala/che-1.geo.json": "0d4048bd696e4449218ac66bf5325a06f59b9b2b215159bb1316f8d985d7c344",
+  "small/jsoniter_scala/che-2.geo.json": "7ef425b4d015204801666ef8b15662519e17aa6d28c35f44cefc103fe730533e",
+  "small/jsoniter_scala/che-3.geo.json": "4b57e4fa2d8cdc28abc985f70f1f2061b1d6d64c45f2b62d7be2960c31ee663b"
+}

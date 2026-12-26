@@ -1,0 +1,254 @@
+{
+  "cp312": {
+    "versions": {
+      "jetjson": "0.1.4",
+      "json": "3.12.14",
+      "msgspec": "0.23.0",
+      "orjson": "3.13.0",
+      "ujson": "6.1.0",
+      "pydantic-core": "2.50.5",
+      "jiter": "0.21.0",
+      "python-rapidjson": "1.26",
+      "yyjson": "4.0.6",
+      "pyyjson": "0.2.0",
+      "pysimdjson": "8.0.0",
+      "cysimdjson": "26.27",
+      "yapic.json": "1.9.5"
+    },
+    "system": {
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+      "cpu": "AMD EPYC 9V74 80-Core Processor",
+      "binary_sha256": "2b297a2cb1d3dbcbdf61a5fb0945a857936ed718433235c91bc50bcfa989c60c"
+    },
+    "corpus_revision": "4eea8ac06d2f95faa1b3bc474f4126480875b45037036c3be93b0dad02ec9a61",
+    "benchmark_sha256": {
+      "holdout.py": "fb09c7177e2833ab0d105b597650850af9baf17ee6d5b00971c28f08324972a4",
+      "inputs.json": "4eea8ac06d2f95faa1b3bc474f4126480875b45037036c3be93b0dad02ec9a61",
+      "run.py": "622e0c7264e8d0e974f8f61491cdea36499505a3bfbbd77c82831a1d987e6555",
+      "cases.py": "5e7897fba2cb5e042b1f639d2721afe864422205f72c14aca8f3d491dd818b8e",
+      "requirements.txt": "45a282e0ba3dd8181f3a96156e72e0c9d8b72e6dcc8f409620e07fb49e552f4b"
+    },
+    "settings": {
+      "suite": "packages",
+      "cpu": 4,
+      "rounds": 17,
+      "target_bytes": 750000,
+      "gc": true,
+      "text": false,
+      "only": null,
+      "case": null
+    },
+    "seeds": [
+      [
+        "1234",
+        137
+      ]
+    ],
+    "summary": {
+      "packages": {
+        "cases": 49,
+        "first": 44,
+        "above_1.05": 42,
+        "within_5_percent": 4,
+        "below_0.95": 3,
+        "first_in_every_run": 44,
+        "first_by_run": [
+          44
+        ],
+        "geomean": 1.2531947639793912,
+        "geomeans_by_run": [
+          1.2531947639793912
+        ],
+        "pairwise": {
+          "json": {
+            "geomean": 4.254846468459792,
+            "qualified": 49,
+            "first": 0
+          },
+          "msgspec": {
+            "geomean": 1.4140788654533305,
+            "qualified": 49,
+            "first": 0
+          },
+          "orjson": {
+            "geomean": 1.4178978329660812,
+            "qualified": 49,
+            "first": 4
+          },
+          "ujson": {
+            "geomean": 2.569670135216978,
+            "qualified": 49,
+            "first": 0
+          },
+          "pydantic-core": {
+            "geomean": 2.2267251383229545,
+            "qualified": 49,
+            "first": 0
+          },
+          "jiter": {
+            "geomean": 1.3825726799816238,
+            "qualified": 49,
+            "first": 1
+          },
+          "python-rapidjson": {
+            "geomean": 3.2855106257471696,
+            "qualified": 49,
+            "first": 0
+          },
+          "yyjson": {
+            "geomean": 1.9250348683075311,
+            "qualified": 34,
+            "first": 0
+          },
+          "pyyjson": {
+            "geomean": 2.012718681489685,
+            "qualified": 49,
+            "first": 0
+          },
+          "pysimdjson": {
+            "geomean": 2.22984366147864,
+            "qualified": 49,
+            "first": 0
+          },
+          "cysimdjson": {
+            "geomean": 2.0787095489270753,
+            "qualified": 49,
+            "first": 0
+          },
+          "yapic.json": {
+            "geomean": 1.97395168563121,
+            "qualified": 49,
+            "first": 0
+          }
+        }
+      }
+    }
+  },
+  "cp315": {
+    "versions": {
+      "jetjson": "0.1.4",
+      "json": "3.15.2",
+      "msgspec": "0.23.0",
+      "orjson": "3.13.0",
+      "ujson": "6.1.0",
+      "pydantic-core": "2.50.5",
+      "jiter": "0.21.0",
+      "python-rapidjson": "1.26",
+      "yyjson": "4.0.6",
+      "pyyjson": "0.2.0",
+      "pysimdjson": "8.0.0",
+      "cysimdjson": "26.27",
+      "yapic.json": "1.9.5"
+    },
+    "system": {
+      "python": "3.15.2 (main, Nov 11 2026, 00:19:20) [Clang 23.1.3 ]",
+      "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+      "cpu": "AMD EPYC 9V74 80-Core Processor",
+      "binary_sha256": "ff9ed02e84fba3f343d93576495c66fc52d773470e09edf175246cb5c09f6d28"
+    },
+    "corpus_revision": "4eea8ac06d2f95faa1b3bc474f4126480875b45037036c3be93b0dad02ec9a61",
+    "benchmark_sha256": {
+      "holdout.py": "fb09c7177e2833ab0d105b597650850af9baf17ee6d5b00971c28f08324972a4",
+      "inputs.json": "4eea8ac06d2f95faa1b3bc474f4126480875b45037036c3be93b0dad02ec9a61",
+      "run.py": "622e0c7264e8d0e974f8f61491cdea36499505a3bfbbd77c82831a1d987e6555",
+      "cases.py": "5e7897fba2cb5e042b1f639d2721afe864422205f72c14aca8f3d491dd818b8e",
+      "requirements.txt": "45a282e0ba3dd8181f3a96156e72e0c9d8b72e6dcc8f409620e07fb49e552f4b"
+    },
+    "settings": {
+      "suite": "packages",
+      "cpu": 4,
+      "rounds": 17,
+      "target_bytes": 750000,
+      "gc": true,
+      "text": false,
+      "only": null,
+      "case": null
+    },
+    "seeds": [
+      [
+        "1234",
+        137
+      ]
+    ],
+    "summary": {
+      "packages": {
+        "cases": 49,
+        "first": 44,
+        "above_1.05": 43,
+        "within_5_percent": 4,
+        "below_0.95": 2,
+        "first_in_every_run": 44,
+        "first_by_run": [
+          44
+        ],
+        "geomean": 1.2679072221163372,
+        "geomeans_by_run": [
+          1.2679072221163372
+        ],
+        "pairwise": {
+          "json": {
+            "geomean": 4.308050807852812,
+            "qualified": 49,
+            "first": 0
+          },
+          "msgspec": {
+            "geomean": 1.4575662995097514,
+            "qualified": 49,
+            "first": 0
+          },
+          "orjson": {
+            "geomean": 1.4506273039635655,
+            "qualified": 49,
+            "first": 1
+          },
+          "ujson": {
+            "geomean": 2.4633540437863073,
+            "qualified": 49,
+            "first": 0
+          },
+          "pydantic-core": {
+            "geomean": 2.192496108024088,
+            "qualified": 49,
+            "first": 0
+          },
+          "jiter": {
+            "geomean": 1.3629250936206472,
+            "qualified": 49,
+            "first": 4
+          },
+          "python-rapidjson": {
+            "geomean": 3.3123522004269788,
+            "qualified": 49,
+            "first": 0
+          },
+          "yyjson": {
+            "geomean": 1.9091433688852688,
+            "qualified": 34,
+            "first": 0
+          },
+          "pyyjson": {
+            "geomean": 2.095497031029588,
+            "qualified": 49,
+            "first": 0
+          },
+          "pysimdjson": {
+            "geomean": 2.3657739591053932,
+            "qualified": 49,
+            "first": 0
+          },
+          "cysimdjson": {
+            "geomean": 2.1294237257224164,
+            "qualified": 49,
+            "first": 0
+          },
+          "yapic.json": {
+            "geomean": 2.110900695792282,
+            "qualified": 49,
+            "first": 0
+          }
+        }
+      }
+    }
+  }
+}

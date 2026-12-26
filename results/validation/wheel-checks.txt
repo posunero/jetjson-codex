@@ -1,0 +1,116 @@
+cp310
+jetjson-0.1.4-cp310-cp310-linux_x86_64.whl
+Extension SHA-256 bd80c120499dfdad493c45ecf70c9520ddf3dbf0d3535191d2fc32be920d44bb
+........................................................................ [ 33%]
+........................................................................ [ 66%]
+........................................................................ [ 99%]
+.                                                                        [100%]
+217 passed in 23.41s
+JSONTestSuite {('i', True): 11, ('i', False): 24, ('n', False): 188, ('y', True): 95}
+Matched 20,000 mutated inputs (4,080 valid)
+Matched 50,000 numbers including float signs and rounding
+Matched every Unicode scalar, raw and escaped, at 16 input offsets
+
+cp311
+jetjson-0.1.4-cp311-cp311-linux_x86_64.whl
+Extension SHA-256 94fa945bf5dc310c242fb4f564b0d33d2969521849f085260c6c9ea6d371b11d
+........................................................................ [ 33%]
+........................................................................ [ 66%]
+........................................................................ [ 99%]
+.                                                                        [100%]
+217 passed in 15.94s
+JSONTestSuite {('i', True): 11, ('i', False): 24, ('n', False): 188, ('y', True): 95}
+Matched 20,000 mutated inputs (4,080 valid)
+Matched 50,000 numbers including float signs and rounding
+Matched every Unicode scalar, raw and escaped, at 16 input offsets
+
+cp312
+jetjson-0.1.4-cp312-cp312-linux_x86_64.whl
+Extension SHA-256 2b297a2cb1d3dbcbdf61a5fb0945a857936ed718433235c91bc50bcfa989c60c
+........................................................................ [ 33%]
+........................................................................ [ 66%]
+........................................................................ [ 99%]
+.                                                                        [100%]
+217 passed in 12.86s
+JSONTestSuite {('i', True): 11, ('i', False): 24, ('n', False): 188, ('y', True): 95}
+Matched 20,000 mutated inputs (4,080 valid)
+Matched 50,000 numbers including float signs and rounding
+Matched every Unicode scalar, raw and escaped, at 16 input offsets
+
+cp313
+jetjson-0.1.4-cp313-cp313-linux_x86_64.whl
+Extension SHA-256 16bd37a0c25db87ef942394783d852d86f47110eab188141d73dc2610e817f29
+........................................................................ [ 33%]
+........................................................................ [ 66%]
+........................................................................ [ 99%]
+.                                                                        [100%]
+217 passed in 13.62s
+JSONTestSuite {('i', True): 11, ('i', False): 24, ('n', False): 188, ('y', True): 95}
+Matched 20,000 mutated inputs (4,080 valid)
+Matched 50,000 numbers including float signs and rounding
+Matched every Unicode scalar, raw and escaped, at 16 input offsets
+
+cp313t
+jetjson-0.1.4-cp313-cp313t-linux_x86_64.whl
+Extension SHA-256 332ff042b364d5203ef6a6e66502b3e99c5fa2ccd3ff9d7056cfe3898f960871
+........................................................................ [ 33%]
+........................................................................ [ 66%]
+........................................................................ [ 99%]
+.                                                                        [100%]
+217 passed in 36.11s
+JSONTestSuite {('i', True): 11, ('i', False): 24, ('n', False): 188, ('y', True): 95}
+Matched 20,000 mutated inputs (4,080 valid)
+Matched 50,000 numbers including float signs and rounding
+Matched every Unicode scalar, raw and escaped, at 16 input offsets
+
+cp314
+jetjson-0.1.4-cp314-cp314-linux_x86_64.whl
+Extension SHA-256 acfb667d448e20edbf1136f2e677b51cd30481d8fd03c5248150c809299a7ee7
+........................................................................ [ 33%]
+........................................................................ [ 66%]
+........................................................................ [ 99%]
+.                                                                        [100%]
+217 passed in 10.45s
+JSONTestSuite {('i', True): 11, ('i', False): 24, ('n', False): 188, ('y', True): 95}
+Matched 20,000 mutated inputs (4,080 valid)
+Matched 50,000 numbers including float signs and rounding
+Matched every Unicode scalar, raw and escaped, at 16 input offsets
+
+cp314t
+jetjson-0.1.4-cp314-cp314t-linux_x86_64.whl
+Extension SHA-256 f3d9c6c44426b5f133065442ebd1038e303273f096fc1f7c76919440a5255247
+........................................................................ [ 33%]
+........................................................................ [ 66%]
+........................................................................ [ 99%]
+.                                                                        [100%]
+217 passed in 13.67s
+JSONTestSuite {('i', True): 11, ('i', False): 24, ('n', False): 188, ('y', True): 95}
+Matched 20,000 mutated inputs (4,080 valid)
+Matched 50,000 numbers including float signs and rounding
+Matched every Unicode scalar, raw and escaped, at 16 input offsets
+
+cp315
+jetjson-0.1.4-cp315-cp315-linux_x86_64.whl
+Extension SHA-256 ff9ed02e84fba3f343d93576495c66fc52d773470e09edf175246cb5c09f6d28
+........................................................................ [ 33%]
+........................................................................ [ 66%]
+........................................................................ [ 99%]
+.                                                                        [100%]
+217 passed in 10.15s
+JSONTestSuite {('i', True): 11, ('i', False): 24, ('n', False): 188, ('y', True): 95}
+Matched 20,000 mutated inputs (4,080 valid)
+Matched 50,000 numbers including float signs and rounding
+Matched every Unicode scalar, raw and escaped, at 16 input offsets
+
+cp315t
+jetjson-0.1.4-cp315-cp315t-linux_x86_64.whl
+Extension SHA-256 76dbca0e3bb9d5669b32c748d018d11e474d6a074931930c901a8c40b72f0148
+........................................................................ [ 33%]
+........................................................................ [ 66%]
+........................................................................ [ 99%]
+.                                                                        [100%]
+217 passed in 13.11s
+JSONTestSuite {('i', True): 11, ('i', False): 24, ('n', False): 188, ('y', True): 95}
+Matched 20,000 mutated inputs (4,080 valid)
+Matched 50,000 numbers including float signs and rounding
+Matched every Unicode scalar, raw and escaped, at 16 input offsets

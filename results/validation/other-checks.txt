@@ -1,0 +1,143 @@
+# CPython 3.12 release and extended checks
+........................................................................ [ 33%]
+........................................................................ [ 66%]
+........................................................................ [ 99%]
+.                                                                        [100%]
+217 passed in 18.23s
+JSONTestSuite {('i', True): 11, ('i', False): 24, ('n', False): 188, ('y', True): 95}
+Matched 1,000,000 mutated inputs (203,341 valid)
+Matched 2,000,000 numbers including float signs and rounding
+Matched every Unicode scalar, raw and escaped, at 16 input offsets
+Passed 39104 substitutions and truncations
+Passed 200000 mixed-width and escape tests
+
+# CPython 3.13 memory allocation trials
+CPython 3.13.5 handled 1752 MemoryErrors in 5400 allocation trials. All follow-up decodes matched.
+
+# Concurrent calls on free-threaded CPython 3.13, 3.14 and 3.15
+CPython 3.13.18 with GIL disabled, 8 workers, 2,048 valid calls, 256 truncations and 256 concurrent clears
+CPython 3.14.10 with GIL disabled, 8 workers, 2,048 valid calls, 256 truncations and 256 concurrent clears
+CPython 3.15.2 with GIL disabled, 8 workers, 2,048 valid calls, 256 truncations and 256 concurrent clears
+
+# Interpreter isolation and cache release
+CPython 3.12.14 created and destroyed 20 subinterpreters
+Live traced bytes after 30k, 60k and clear_cache() were 479714, 479802, 22800
+CPython 3.15.2 created and destroyed 20 subinterpreters
+Live traced bytes after 30k, 60k and clear_cache() were 455178, 455266, 22800
+
+# Large trees under both cyclic GC settings and cleanup of unfinished containers
+CPython 3.12.14 matched 2000 large trees and their truncations in both GC modes
+Live traced bytes after 100 and 1,100 nested failures were 312 and 1048
+CPython 3.15.2 matched 2000 large trees and their truncations in both GC modes
+Live traced bytes after 100 and 1,100 nested failures were 800 and 856
+
+# Integer limits, short strings and repeated labels on CPython 3.12 and 3.15
+Checked 1,048,576 signed and unsigned integer values on CPython 3.12.14
+Checked 524,288 short string values as both bytes and str
+Checked another 1,048,576 signed and unsigned integers near 128-bit limits
+Checked another 524,288 string values of 9 to 49 bytes as both bytes and str
+Checked 1,048,576 signed and unsigned integer values on CPython 3.15.2
+Checked 524,288 short string values as both bytes and str
+Checked another 1,048,576 signed and unsigned integers near 128-bit limits
+Checked another 524,288 string values of 9 to 49 bytes as both bytes and str
+
+# Fallback builds in order of JETJSON_PORTABLE, JETJSON_NO_SIMD, JETJSON_NO_AVX512
+........................................................................ [ 33%]
+........................................................................ [ 66%]
+........................................................................ [ 99%]
+.                                                                        [100%]
+217 passed in 16.23s
+JSONTestSuite {('i', True): 11, ('i', False): 24, ('n', False): 188, ('y', True): 95}
+Matched 100,000 mutated inputs (20,314 valid)
+Matched 200,000 numbers including float signs and rounding
+Matched every Unicode scalar, raw and escaped, at 16 input offsets
+........................................................................ [ 33%]
+........................................................................ [ 66%]
+........................................................................ [ 99%]
+.                                                                        [100%]
+217 passed in 16.32s
+JSONTestSuite {('i', True): 11, ('i', False): 24, ('n', False): 188, ('y', True): 95}
+Matched 100,000 mutated inputs (20,314 valid)
+Matched 200,000 numbers including float signs and rounding
+Matched every Unicode scalar, raw and escaped, at 16 input offsets
+........................................................................ [ 33%]
+........................................................................ [ 66%]
+........................................................................ [ 99%]
+.                                                                        [100%]
+217 passed in 10.46s
+JSONTestSuite {('i', True): 11, ('i', False): 24, ('n', False): 188, ('y', True): 95}
+Matched 100,000 mutated inputs (20,314 valid)
+Matched 200,000 numbers including float signs and rounding
+Matched every Unicode scalar, raw and escaped, at 16 input offsets
+
+# AddressSanitizer and UndefinedBehaviorSanitizer
+........................................................................ [ 33%]
+........................................................................ [ 66%]
+........................................................................ [ 99%]
+.                                                                        [100%]
+217 passed in 37.00s
+JSONTestSuite {('i', True): 11, ('i', False): 24, ('n', False): 188, ('y', True): 95}
+Matched 200,000 mutated inputs (41,123 valid)
+Matched 250,000 numbers including float signs and rounding
+Matched every Unicode scalar, raw and escaped, at 16 input offsets
+
+# Clang on Linux x86-64
+clang version 18.1.6 (https://github.com/ziglang/zig-bootstrap 98bc6bf4fc4009888d33941daf6b600d20a42a56)
+217 passed in 12.65s
+clang version 17.0.6 (https://github.com/ziglang/zig-bootstrap 4a292e8ac57c58f7a011cbf10602a86180771683)
+217 passed in 11.17s
+clang version 21.1.0
+217 passed in 9.70s
+clang version 19.1.7 (https://github.com/ziglang/zig-bootstrap de1b01a8c1dddf75a560123ac1c2ab182b4830da)
+217 passed in 9.10s
+clang version 20.1.2 (https://github.com/ziglang/zig-bootstrap 7ef74e656cf8ddbd6bf891a8475892aa1afa6891)
+217 passed in 10.04s
+clang version 22.1.8
+217 passed in 9.55s
+
+# Default source installation
+Standard source build verified
+JSONTestSuite {('i', True): 11, ('i', False): 24, ('n', False): 188, ('y', True): 95}
+Matched 20,000 mutated inputs (4,080 valid)
+Matched 50,000 numbers including float signs and rounding
+Matched every Unicode scalar, raw and escaped, at 16 input offsets
+Recorded source build 2888cce74388ab8a2e385be89e285036f29a7287006e5d412ac833b3b916fe90
+
+# Binary selection from the directory containing all wheels
+_core.cpython-310-x86_64-linux-gnu.so
+_core.cpython-311-x86_64-linux-gnu.so
+_core.cpython-312-x86_64-linux-gnu.so
+_core.cpython-313-x86_64-linux-gnu.so
+_core.cpython-313t-x86_64-linux-gnu.so
+_core.cpython-314-x86_64-linux-gnu.so
+_core.cpython-314t-x86_64-linux-gnu.so
+_core.cpython-315-x86_64-linux-gnu.so
+_core.cpython-315t-x86_64-linux-gnu.so
+
+# CPython 3.15 with AddressSanitizer and UndefinedBehaviorSanitizer
+                 U PyLongWriter_Create
+                 U PyLongWriter_Finish
+........................................................................ [ 33%]
+........................................................................ [ 66%]
+........................................................................ [ 99%]
+.                                                                        [100%]
+217 passed in 51.05s
+JSONTestSuite {('i', True): 11, ('i', False): 24, ('n', False): 188, ('y', True): 95}
+Matched 200,000 mutated inputs (41,123 valid)
+Matched 250,000 numbers including float signs and rounding
+Matched every Unicode scalar, raw and escaped, at 16 input offsets
+Checked 1,048,576 signed and unsigned integer values on CPython 3.15.2
+Checked 524,288 short string values as both bytes and str
+Checked another 1,048,576 signed and unsigned integers near 128-bit limits
+Checked another 524,288 string values of 9 to 49 bytes as both bytes and str
+
+# All benchmark documents on the nine installed wheels
+cp310 matched all 149 cases and 5,148 documents as bytes and str
+cp311 matched all 149 cases and 5,148 documents as bytes and str
+cp312 matched all 149 cases and 5,148 documents as bytes and str
+cp313 matched all 149 cases and 5,148 documents as bytes and str
+cp314 matched all 149 cases and 5,148 documents as bytes and str
+cp315 matched all 149 cases and 5,148 documents as bytes and str
+cp313t matched all 149 cases and 5,148 documents as bytes and str
+cp314t matched all 149 cases and 5,148 documents as bytes and str
+cp315t matched all 149 cases and 5,148 documents as bytes and str

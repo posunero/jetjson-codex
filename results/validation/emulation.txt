@@ -1,0 +1,59 @@
+Target qemu64
+CPython 3.12.14 x86_64 little endian
+SHA256 2b297a2cb1d3dbcbdf61a5fb0945a857936ed718433235c91bc50bcfa989c60c
+JSONTestSuite {('i', True): 11, ('i', False): 24, ('n', False): 188, ('y', True): 95}
+Matched 10,000 mutated inputs (2,035 valid)
+Matched 25,000 numbers including float signs and rounding
+........................................................................ [ 33%]
+........................................................................ [ 66%]
+........................................................................ [ 99%]
+.                                                                        [100%]
+217 passed in 101.82s (0:01:41)
+
+Target Nehalem
+CPython 3.12.14 x86_64 little endian
+SHA256 2b297a2cb1d3dbcbdf61a5fb0945a857936ed718433235c91bc50bcfa989c60c
+JSONTestSuite {('i', True): 11, ('i', False): 24, ('n', False): 188, ('y', True): 95}
+Matched 10,000 mutated inputs (2,035 valid)
+Matched 25,000 numbers including float signs and rounding
+........................................................................ [ 33%]
+........................................................................ [ 66%]
+........................................................................ [ 99%]
+.                                                                        [100%]
+217 passed in 115.09s (0:01:55)
+
+Target Haswell-noTSX
+CPython 3.12.14 x86_64 little endian
+SHA256 2b297a2cb1d3dbcbdf61a5fb0945a857936ed718433235c91bc50bcfa989c60c
+JSONTestSuite {('i', True): 11, ('i', False): 24, ('n', False): 188, ('y', True): 95}
+Matched 10,000 mutated inputs (2,035 valid)
+Matched 25,000 numbers including float signs and rounding
+........................................................................ [ 33%]
+........................................................................ [ 66%]
+........................................................................ [ 99%]
+.                                                                        [100%]
+217 passed in 97.29s (0:01:37)
+
+Target aarch64
+CPython 3.12.14 aarch64 little endian
+SHA256 732d7da73accba354705e1c42abffab43aa11913fb2807213bc5458583935d42
+JSONTestSuite {('i', True): 11, ('i', False): 24, ('n', False): 188, ('y', True): 95}
+Matched 10,000 mutated inputs (2,035 valid)
+Matched 25,000 numbers including float signs and rounding
+........................................................................ [ 33%]
+........................................................................ [ 66%]
+........................................................................ [ 99%]
+.                                                                        [100%]
+217 passed in 223.51s (0:03:43)
+
+Target s390x
+CPython 3.12.14 s390x big endian
+SHA256 09bc71b5d38040bcf6d5ae945c4157eac56304b31e57a4e23af64752e79fd92b
+JSONTestSuite {('i', True): 11, ('i', False): 24, ('n', False): 188, ('y', True): 95}
+Matched 10,000 mutated inputs (2,035 valid)
+Matched 25,000 numbers including float signs and rounding
+........................................................................ [ 33%]
+........................................................................ [ 66%]
+........................................................................ [ 99%]
+.                                                                        [100%]
+217 passed in 274.35s (0:04:34)

@@ -1,0 +1,243 @@
+{
+  "date_utc": "2026-12-26",
+  "packages": {
+    "msgspec": {
+      "version": "0.23.0",
+      "source": "https://pypi.org/pypi/msgspec/json",
+      "release_first_upload_utc": "2026-11-28T19:27:19.487553Z",
+      "extensions": {
+        "cp312": {
+          "file": "msgspec/_core.cpython-312-x86_64-linux-gnu.so",
+          "sha256": "53967e0cda1b30c20f87e52a1c11341b1398e8820f937c957ad7b4d847e44202",
+          "bytes": 447920
+        },
+        "cp315": {
+          "file": "msgspec/_core.cpython-315-x86_64-linux-gnu.so",
+          "sha256": "ae0dc00670e1885e1a3c369bcda310e05a68ec8a0eb7382eed6286cc05c67e6a",
+          "bytes": 453008
+        }
+      }
+    },
+    "orjson": {
+      "version": "3.13.0",
+      "source": "https://pypi.org/pypi/orjson/json",
+      "release_first_upload_utc": "2026-10-07T14:07:54.539211Z",
+      "extensions": {
+        "cp312": {
+          "file": "orjson/orjson.cpython-312-x86_64-linux-gnu.so",
+          "sha256": "6a09a45a5fec25fd32518e91f98dcfadf029731adce224762b1d1c4e6822ba86",
+          "bytes": 239064
+        },
+        "cp315": {
+          "file": "orjson/orjson.cpython-315-x86_64-linux-gnu.so",
+          "sha256": "e20349651c7e26d21dffebbd1e8625c6a3636343b797b696abc9e1f8ce5aa217",
+          "bytes": 239296
+        }
+      }
+    },
+    "ujson": {
+      "version": "6.1.0",
+      "source": "https://pypi.org/pypi/ujson/json",
+      "release_first_upload_utc": "2026-11-03T11:34:45.972386Z",
+      "extensions": {
+        "cp312": {
+          "file": "ujson.cpython-312-x86_64-linux-gnu.so",
+          "sha256": "a8fc5e50f0b9d95f5796cc772485ec42ae53b2af25eda363d5a5acc7f0e6e7c7",
+          "bytes": 106248
+        },
+        "cp315": {
+          "file": "ujson.cpython-315-x86_64-linux-gnu.so",
+          "sha256": "904d89077fddaae451f698bba55bafb2c1220bbdba943bd6460d5a630fdb14b8",
+          "bytes": 106248
+        }
+      }
+    },
+    "pydantic-core": {
+      "version": "2.50.5",
+      "source": "https://pypi.org/pypi/pydantic-core/json",
+      "release_first_upload_utc": "2026-11-19T12:53:19.891137Z",
+      "extensions": {
+        "cp312": {
+          "file": "pydantic_core/_pydantic_core.cpython-312-x86_64-linux-gnu.so",
+          "sha256": "5a4a3db332322933011ec4f09f465550a5688d0a57a96ddcfb9eef0818a9f9ed",
+          "bytes": 5040632
+        },
+        "cp315": {
+          "file": "pydantic_core/_pydantic_core.cpython-315-x86_64-linux-gnu.so",
+          "sha256": "17861b1cd01425a4b1f61e2551b8d57c3dfa84519048eadb78ce6113a1f51770",
+          "bytes": 5083064
+        }
+      }
+    },
+    "jiter": {
+      "version": "0.21.0",
+      "source": "https://pypi.org/pypi/jiter/json",
+      "release_first_upload_utc": "2026-12-17T20:06:26.305736Z",
+      "extensions": {
+        "cp312": {
+          "file": "jiter/jiter.cpython-312-x86_64-linux-gnu.so",
+          "sha256": "e7ec6ad5e4281e007e9a1ea0f6546e7d0ab9d470f9d66702a0cea04f7bfd59ee",
+          "bytes": 993440
+        },
+        "cp315": {
+          "file": "jiter/jiter.cpython-315-x86_64-linux-gnu.so",
+          "sha256": "fc35d48d26512cec4dc360831aebc612e64df019ecd95cf48e4e59654f74ec2c",
+          "bytes": 999968
+        }
+      }
+    },
+    "python-rapidjson": {
+      "version": "1.26",
+      "source": "https://pypi.org/pypi/python-rapidjson/json",
+      "release_first_upload_utc": "2026-11-01T07:32:05.253099Z",
+      "extensions": {
+        "cp312": {
+          "file": "rapidjson.cpython-312-x86_64-linux-gnu.so",
+          "sha256": "fd54ba7ce5e7d184c6f28c78b42cdcc7f55efe7d3f26d8b45310ba2192fd3c80",
+          "bytes": 7505512
+        },
+        "cp315": {
+          "file": "rapidjson.cpython-315-x86_64-linux-gnu.so",
+          "sha256": "a2e8badec1013fa2cbd28e223e1791ffb6f0ad1bf4b2a9efbfc54c8c5410a092",
+          "bytes": 7496688
+        }
+      }
+    },
+    "yyjson": {
+      "version": "4.0.6",
+      "source": "https://pypi.org/pypi/yyjson/json",
+      "release_first_upload_utc": "2025-02-16T13:38:15.791862Z",
+      "extensions": {
+        "cp312": {
+          "file": "cyyjson.abi3.so",
+          "sha256": "ae08f44ad88015a77e53afaa0cbbe3ada9b07b59a5e37037a3bd5d43ddc10631",
+          "bytes": 1981016
+        },
+        "cp315": {
+          "file": "cyyjson.abi3-x86_64-linux-gnu.so",
+          "sha256": "c20915bcb6f525b89aa1d4fb72f3fbaf52c20d6490a7f5a93be2bfd10454ad7f",
+          "bytes": 1618600
+        }
+      }
+    },
+    "pyyjson": {
+      "version": "0.2.0",
+      "source": "https://pypi.org/pypi/pyyjson/json",
+      "release_first_upload_utc": "2023-03-01T08:35:51.639342Z",
+      "extensions": {
+        "cp312": {
+          "file": "pyyjson/cserde.cpython-312-x86_64-linux-gnu.so",
+          "sha256": "26990e2245d70beaaae8e58a6167f7859eca1f394884b2b705efab7d3d1dcefd",
+          "bytes": 1227328
+        },
+        "cp315": {
+          "file": "pyyjson/cserde.cpython-315-x86_64-linux-gnu.so",
+          "sha256": "996b24f99b6977b38a43b6a4ff248bc4926cf2dcf6a42d90b91cc5266ca9181d",
+          "bytes": 1227808
+        }
+      }
+    },
+    "pysimdjson": {
+      "version": "8.0.0",
+      "source": "https://pypi.org/pypi/pysimdjson/json",
+      "release_first_upload_utc": "2026-11-11T13:21:55.328780Z",
+      "extensions": {
+        "cp312": {
+          "file": "csimdjson.cpython-312-x86_64-linux-gnu.so",
+          "sha256": "96e6a3a04ce4f0e6a39b3bbf18c164fbd459aac0e5aebaaa6de8543c9c7d7014",
+          "bytes": 13641408
+        },
+        "cp315": {
+          "file": "csimdjson.cpython-315-x86_64-linux-gnu.so",
+          "sha256": "3a7808be74dcb67f5d4e50561c851cf2a670a4ece3a313c6718f3b4ab86a5f21",
+          "bytes": 13663800
+        }
+      }
+    },
+    "cysimdjson": {
+      "version": "26.27",
+      "source": "https://pypi.org/pypi/cysimdjson/json",
+      "release_first_upload_utc": "2026-06-30T11:28:46.318184Z",
+      "extensions": {
+        "cp312": {
+          "file": "cysimdjson/cysimdjson.cpython-312-x86_64-linux-gnu.so",
+          "sha256": "7e42e315d34a398b4f9135538fabc5a71ee748f27662de391a81bfadebb9d32b",
+          "bytes": 6725616
+        },
+        "cp315": {
+          "file": "cysimdjson/cysimdjson.cpython-315-x86_64-linux-gnu.so",
+          "sha256": "b4a00d24998a1ab1366ad669d7f36d5cecebdfbca4165b64801482ad45eabe95",
+          "bytes": 4819840
+        }
+      }
+    },
+    "yapic.json": {
+      "version": "1.9.5",
+      "source": "https://pypi.org/pypi/yapic.json/json",
+      "release_first_upload_utc": "2024-09-29T18:42:46.587673Z",
+      "extensions": {
+        "cp312": {
+          "file": "yapic/json/_json.cpython-312-x86_64-linux-gnu.so",
+          "sha256": "cf910812d82c00de93b211ec9c0cfcb8c0025903cca8edf81ee4a8824f6b27d4",
+          "bytes": 1688552
+        },
+        "cp315": {
+          "file": "yapic/json/_json.cpython-315-x86_64-linux-gnu.so",
+          "sha256": "17eae27e8a3ca4cb33c3685770766ddabfb8bc269c581db0eebe84ec4ec312dc",
+          "bytes": 1688976
+        }
+      }
+    },
+    "simplejson": {
+      "version": "4.3.0",
+      "source": "https://pypi.org/pypi/simplejson/json",
+      "release_first_upload_utc": "2026-11-10T20:54:25.946419Z",
+      "extensions": {
+        "cp312": {
+          "file": "simplejson/_speedups.cpython-312-x86_64-linux-gnu.so",
+          "sha256": "41c9a0b85ac79ba0ca912b1fd9fa42760b23f68402dd31ff95e80395391c1d26",
+          "bytes": 444168
+        },
+        "cp315": {
+          "file": "simplejson/_speedups.cpython-315-x86_64-linux-gnu.so",
+          "sha256": "4dc5014d6f2703791d42210a328e3cd00b02d60b4811491522627ae58f6c0056",
+          "bytes": 420368
+        }
+      }
+    },
+    "jsonyx": {
+      "version": "2.8.0.post1",
+      "source": "https://pypi.org/pypi/jsonyx/json",
+      "release_first_upload_utc": "2026-12-15T08:07:07.742699Z",
+      "extensions": {
+        "cp312": {
+          "file": "_jsonyx.cpython-312-x86_64-linux-gnu.so",
+          "sha256": "13b1881077a9c2898388f36fa06b5a2e15d323bf7e27c94e0ce7e648b39b3478",
+          "bytes": 842944
+        },
+        "cp315": {
+          "file": "_jsonyx.cpython-315-x86_64-linux-gnu.so",
+          "sha256": "d0875bd1c0037b9d9a683d4f8bc050e0810f6d3ed49953e64bf17868fe664c3d",
+          "bytes": 844176
+        }
+      }
+    },
+    "pyjson5": {
+      "version": "2.1.0",
+      "source": "https://pypi.org/pypi/pyjson5/json",
+      "release_first_upload_utc": "2026-12-17T04:01:06.586287Z",
+      "extensions": {
+        "cp312": {
+          "file": "pyjson5/pyjson5.cpython-312-x86_64-linux-gnu.so",
+          "sha256": "b583537ad437cacdf87c2e8ba5c21c55e029d6d60af49b75495aff9a6e884b18",
+          "bytes": 458424
+        },
+        "cp315": {
+          "file": "pyjson5/pyjson5.cpython-315-x86_64-linux-gnu.so",
+          "sha256": "1373e17d2f74da45c82d98787791187454dbd889e210cb16a365dc9e305d0cee",
+          "bytes": 462736
+        }
+      }
+    }
+  }
+}

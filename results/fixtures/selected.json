@@ -1,0 +1,174 @@
+{
+  "candidates": {
+    "cysimdjson": 0,
+    "jiter": 11,
+    "jsonyx": 0,
+    "msgspec": 1,
+    "orjson": 21,
+    "pydantic-core": 0,
+    "pyjson5": 1,
+    "pysimdjson": 0,
+    "python-rapidjson": 0,
+    "pyyjson": 0,
+    "simplejson": 0,
+    "ujson": 4,
+    "yapic.json": 0,
+    "yyjson": 0
+  },
+  "files": [
+    {
+      "name": "jiter/01-true_object",
+      "member": "jiter-0.21.0/crates/jiter/benches/true_object.json",
+      "bytes": 1390,
+      "sha256": "dabc5bf95db84faa629d9608b839866fe7e5dd57eb5c9986a439fc81ba711d22",
+      "normalized_sha256": "3003dac93a847f63455b24dd6127bc21448c74beb632c50e110a366320fa3ca4"
+    },
+    {
+      "name": "jiter/02-pass1",
+      "member": "jiter-0.21.0/crates/jiter/benches/pass1.json",
+      "bytes": 1441,
+      "sha256": "a46f670e9676dd3d5a22ccbd44be74391cd57867f0a20ee9c5bba2c1e9742239",
+      "normalized_sha256": "7387fa4a7767c3f251b400722bcfb303c1c9eb02e2947d6a967f043847e5493b"
+    },
+    {
+      "name": "jiter/03-short_numbers",
+      "member": "jiter-0.21.0/crates/jiter/benches/short_numbers.json",
+      "bytes": 4801,
+      "sha256": "ddb21e7ed0355fe371d013a930bcf7d1ebc896e5798c8cb5fb62c55d0897aeb2",
+      "normalized_sha256": "f1ee3fd2112de34efb47637acec80d5624e42a3a40b4084f68068523854f1e72"
+    },
+    {
+      "name": "jiter/04-short_floats",
+      "member": "jiter-0.21.0/crates/jiter/benches/short_floats.json",
+      "bytes": 7781,
+      "sha256": "7a4999d183e232b56db4bdd79743c688fc6327c7bc0b240028b8c9446f376bad",
+      "normalized_sha256": "3c05344ca0e2f4bb8c2b2709490bc9e489442e2110c3605cbfbce9e15f623060"
+    },
+    {
+      "name": "jiter/05-doubles_array",
+      "member": "jiter-0.21.0/crates/jiter/benches/doubles_array.json",
+      "bytes": 19001,
+      "sha256": "9b26808ad305e3412bd11bc2aee20fcb8e95e52fc521b9ac330cba7cb9ad4892",
+      "normalized_sha256": "1c9451a3953bb5beb45dc16c690199e77cd3c7ca3b2499c6dfca0ffcf88780d2"
+    },
+    {
+      "name": "jiter/06-floats_array",
+      "member": "jiter-0.21.0/crates/jiter/benches/floats_array.json",
+      "bytes": 19356,
+      "sha256": "e43124e6117e67fd03a7b49ee214cb2b96beecc70b430f170b6d5692f91d2d8d",
+      "normalized_sha256": "3fcf80e24b08eafce39d4b79e81b24db6fd5374174a8f7e601d2b40033f23baf"
+    },
+    {
+      "name": "jiter/07-massive_ints_array",
+      "member": "jiter-0.21.0/crates/jiter/benches/massive_ints_array.json",
+      "bytes": 62332,
+      "sha256": "725257ff2e2a3b7dc4e8672041c7160571648946074cb02164882faf46f94653",
+      "normalized_sha256": "f362b92d9446ab710fb3bef296eb7fc70d0cfce6e267553c46f518a0d6add366"
+    },
+    {
+      "name": "jiter/08-string_array_unique",
+      "member": "jiter-0.21.0/crates/jiter/benches/string_array_unique.json",
+      "bytes": 90000,
+      "sha256": "97b8e4e860b58c3fa0ac536a6f2b61a213ebf35d252f6c26fe2f29223d231769",
+      "normalized_sha256": "61e16a160c679f5433045c5767992ee337bc26984d6fb9be2c2b6c6c6b130004"
+    },
+    {
+      "name": "msgspec/01-scm_file_list",
+      "member": "msgspec-0.23.0/src/msgspec.egg-info/scm_file_list.json",
+      "bytes": 5334,
+      "sha256": "43b7a7617c34b7ac33d654946b316056de5eb6a6bd36ddf76791523decbe40d3",
+      "normalized_sha256": "69e46758830b1b2dd777c432b906dead45cbda981737a54677b245bb95c8093c"
+    },
+    {
+      "name": "orjson/01-.cargo-checksum",
+      "member": "orjson-3.13.0/include/cargo/shlex-2.0.1/.cargo-checksum.json",
+      "bytes": 1099,
+      "sha256": "0251389c1c8b5d3773865f048973f6a76783fb2ce87e2f134a5aeaf558c9ee3b",
+      "normalized_sha256": "0251389c1c8b5d3773865f048973f6a76783fb2ce87e2f134a5aeaf558c9ee3b"
+    },
+    {
+      "name": "orjson/02-.cargo-checksum",
+      "member": "orjson-3.13.0/include/cargo/zmij-1.0.23/.cargo-checksum.json",
+      "bytes": 1439,
+      "sha256": "9e9683de9ffe4b12096110ddd77d51efaeced83e743290feb2cfa3c642c205dd",
+      "normalized_sha256": "9e9683de9ffe4b12096110ddd77d51efaeced83e743290feb2cfa3c642c205dd"
+    },
+    {
+      "name": "orjson/03-.cargo-checksum",
+      "member": "orjson-3.13.0/include/cargo/no-panic-0.1.37/.cargo-checksum.json",
+      "bytes": 1737,
+      "sha256": "f7646e0906f34254b8abcd73af21e47e086f987421cacc435cf93cb62e930a5c",
+      "normalized_sha256": "f7646e0906f34254b8abcd73af21e47e086f987421cacc435cf93cb62e930a5c"
+    },
+    {
+      "name": "orjson/04-.cargo-checksum",
+      "member": "orjson-3.13.0/include/cargo/unicode-ident-1.0.26/.cargo-checksum.json",
+      "bytes": 2079,
+      "sha256": "33063c6ffafa4a6540bfe30753c10fc41e13a80e05ab6c44bd9af0cb69d47698",
+      "normalized_sha256": "33063c6ffafa4a6540bfe30753c10fc41e13a80e05ab6c44bd9af0cb69d47698"
+    },
+    {
+      "name": "orjson/05-.cargo-checksum",
+      "member": "orjson-3.13.0/include/cargo/jiff-core-0.1.1/.cargo-checksum.json",
+      "bytes": 2474,
+      "sha256": "19e6ef4b75957e360dc7d941d7d9979ed994fe06b09d481479e89febfac33d9d",
+      "normalized_sha256": "19e6ef4b75957e360dc7d941d7d9979ed994fe06b09d481479e89febfac33d9d"
+    },
+    {
+      "name": "orjson/06-.cargo-checksum",
+      "member": "orjson-3.13.0/include/cargo/cc-1.6.0/.cargo-checksum.json",
+      "bytes": 2859,
+      "sha256": "3ac3ac29db8ad703dc0adec68e8aaa9861ddd1f854bc5dd3659834ed71de91c0",
+      "normalized_sha256": "3ac3ac29db8ad703dc0adec68e8aaa9861ddd1f854bc5dd3659834ed71de91c0"
+    },
+    {
+      "name": "orjson/07-.cargo-checksum",
+      "member": "orjson-3.13.0/include/cargo/gimli-0.34.0/.cargo-checksum.json",
+      "bytes": 4940,
+      "sha256": "cccce9ce2a61c3730593b807fcaf6c4358afa3f84c5b0d8317ee9da797416b06",
+      "normalized_sha256": "cccce9ce2a61c3730593b807fcaf6c4358afa3f84c5b0d8317ee9da797416b06"
+    },
+    {
+      "name": "orjson/08-.cargo-checksum",
+      "member": "orjson-3.13.0/include/cargo/libc-0.2.190/.cargo-checksum.json",
+      "bytes": 45968,
+      "sha256": "c57ab582b00f2a50c9c4c3e698f50d91e25740bbeadc9a5a0a1d2beedd7fac03",
+      "normalized_sha256": "c57ab582b00f2a50c9c4c3e698f50d91e25740bbeadc9a5a0a1d2beedd7fac03"
+    },
+    {
+      "name": "pyjson5/01-npm-package",
+      "member": "pyjson5-2.1.0/third-party/json5-tests/misc/npm-package.json",
+      "bytes": 2187,
+      "sha256": "810a9c818366e3ae9fb8c11775316860ab264d8981a7d47954d26bbefd4d2a02",
+      "normalized_sha256": "0e2e014eac6199b1eb60a2f145ebc4c6b2a66b7d74212e04c48e9cb930378d9c"
+    },
+    {
+      "name": "ujson/01-comprehensive",
+      "member": "ujson-6.1.0/tests/comprehensive.json",
+      "bytes": 3978,
+      "sha256": "578240466b89fd6b1f895af9564e778ca37d483b05360fe2599af112446e7fff",
+      "normalized_sha256": "ca86f94b3bda8d58320b846375d95e6ae6f6ca8fbe53428738de81138d4a4e5f"
+    },
+    {
+      "name": "ujson/02-scm_file_list",
+      "member": "ujson-6.1.0/ujson.egg-info/scm_file_list.json",
+      "bytes": 5300,
+      "sha256": "19d2ec2e1ffe8d40181504ab4f3bfcd02fb249ce5ab7187e8b2da98d6bce5623",
+      "normalized_sha256": "1366a2be9856063ac7e5911f12b8f0c64b1d51a1b0b876cfe6c2c80e470f13e3"
+    },
+    {
+      "name": "ujson/03-334-reproducer",
+      "member": "ujson-6.1.0/tests/334-reproducer.json",
+      "bytes": 29345,
+      "sha256": "1aea3dbbd39033de9fb8fd8bc33105b32345992125bcc2377d61438406ab0270",
+      "normalized_sha256": "14e9c47f4f8f305106f82635868a9b9abb40b576e287e8548e32df093c6bef2a"
+    },
+    {
+      "name": "ujson/04-sample",
+      "member": "ujson-6.1.0/tests/sample.json",
+      "bytes": 687492,
+      "sha256": "f2f671a4eab2b1c885b0dad08d3c6b5c3bc7484307677bd1c0388bb00e44593f",
+      "normalized_sha256": "7ee2b1a1c477c6371f31f784a09b4ecfc820dae85139e4b5fb468e6e7c7edd27"
+    }
+  ]
+}

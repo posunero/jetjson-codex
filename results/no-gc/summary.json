@@ -1,0 +1,1252 @@
+{
+  "cp312": {
+    "versions": {
+      "jetjson": "0.1.4",
+      "json": "3.12.14",
+      "msgspec": "0.23.0",
+      "orjson": "3.13.0",
+      "ujson": "6.1.0",
+      "pydantic-core": "2.50.5",
+      "jiter": "0.21.0",
+      "python-rapidjson": "1.26",
+      "yyjson": "4.0.6",
+      "pyyjson": "0.2.0",
+      "pysimdjson": "8.0.0",
+      "cysimdjson": "26.27",
+      "yapic.json": "1.9.5"
+    },
+    "system": {
+      "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+      "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+      "cpu": "AMD EPYC 9V74 80-Core Processor",
+      "binary_sha256": "2b297a2cb1d3dbcbdf61a5fb0945a857936ed718433235c91bc50bcfa989c60c"
+    },
+    "corpus_revision": "4197c425e857f0ec38e89822fdd0bd9ea21f4daf",
+    "benchmark_sha256": {
+      "run.py": "622e0c7264e8d0e974f8f61491cdea36499505a3bfbbd77c82831a1d987e6555",
+      "cases.py": "5e7897fba2cb5e042b1f639d2721afe864422205f72c14aca8f3d491dd818b8e",
+      "sha256.json": "79197131e9c20009e28a82e64962695dc240f212750fbda966a4c06c71ebc285",
+      "small.json": "4be4631bc99688f3f6251bf68372a743365aacbd518a048fbb94da7404d8426f",
+      "packages.json": "9f173521020b1baac2464aebb8dc7c69fea20a9fe02fe392ec07d90e3083ec9f",
+      "requirements.txt": "45a282e0ba3dd8181f3a96156e72e0c9d8b72e6dcc8f409620e07fb49e552f4b"
+    },
+    "settings": {
+      "suite": "all",
+      "cpu": 4,
+      "text": false,
+      "gc": false,
+      "rounds": 35,
+      "target_bytes": 1250000,
+      "only": null,
+      "case": null
+    },
+    "seeds": [
+      [
+        "1234",
+        137
+      ],
+      [
+        "42",
+        173
+      ],
+      [
+        "8889",
+        211
+      ]
+    ],
+    "summary": {
+      "corpus": {
+        "cases": 22,
+        "first": 22,
+        "above_1.05": 22,
+        "within_5_percent": 0,
+        "below_0.95": 0,
+        "first_in_every_run": 22,
+        "first_by_run": [
+          22,
+          22,
+          22
+        ],
+        "geomean": 1.3274578811514945,
+        "geomeans_by_run": [
+          1.3236410522217943,
+          1.306574065515962,
+          1.315498083630183
+        ],
+        "pairwise": {
+          "json": {
+            "geomean": 3.5762296753049103,
+            "qualified": 22,
+            "first": 0
+          },
+          "msgspec": {
+            "geomean": 1.5278791706612151,
+            "qualified": 22,
+            "first": 0
+          },
+          "orjson": {
+            "geomean": 1.3856953791841014,
+            "qualified": 22,
+            "first": 0
+          },
+          "ujson": {
+            "geomean": 2.3458891019982513,
+            "qualified": 22,
+            "first": 0
+          },
+          "pydantic-core": {
+            "geomean": 2.179432900947945,
+            "qualified": 22,
+            "first": 0
+          },
+          "jiter": {
+            "geomean": 1.5453581634117441,
+            "qualified": 22,
+            "first": 0
+          },
+          "python-rapidjson": {
+            "geomean": 3.4295452361583973,
+            "qualified": 22,
+            "first": 0
+          },
+          "yyjson": {
+            "geomean": 1.8306256317730565,
+            "qualified": 10,
+            "first": 0
+          },
+          "pyyjson": {
+            "geomean": 2.0379191772201697,
+            "qualified": 22,
+            "first": 0
+          },
+          "pysimdjson": {
+            "geomean": 2.0334132524785344,
+            "qualified": 22,
+            "first": 0
+          },
+          "cysimdjson": {
+            "geomean": 2.1718278171473626,
+            "qualified": 22,
+            "first": 0
+          },
+          "yapic.json": {
+            "geomean": 1.9347599236386697,
+            "qualified": 22,
+            "first": 0
+          }
+        }
+      },
+      "small": {
+        "cases": 8,
+        "first": 8,
+        "above_1.05": 7,
+        "within_5_percent": 1,
+        "below_0.95": 0,
+        "first_in_every_run": 7,
+        "first_by_run": [
+          7,
+          8,
+          8
+        ],
+        "geomean": 1.2044750840334897,
+        "geomeans_by_run": [
+          1.1791978025321812,
+          1.2506812746671752,
+          1.1809562196097008
+        ],
+        "pairwise": {
+          "json": {
+            "geomean": 4.503393201410228,
+            "qualified": 8,
+            "first": 0
+          },
+          "msgspec": {
+            "geomean": 1.4046986681875102,
+            "qualified": 8,
+            "first": 0
+          },
+          "orjson": {
+            "geomean": 1.2498844582320097,
+            "qualified": 8,
+            "first": 0
+          },
+          "ujson": {
+            "geomean": 1.9434134735937152,
+            "qualified": 8,
+            "first": 0
+          },
+          "pydantic-core": {
+            "geomean": 2.1412034008994842,
+            "qualified": 8,
+            "first": 0
+          },
+          "jiter": {
+            "geomean": 1.3916191235097914,
+            "qualified": 8,
+            "first": 0
+          },
+          "python-rapidjson": {
+            "geomean": 2.8885729353253367,
+            "qualified": 8,
+            "first": 0
+          },
+          "yyjson": {
+            "geomean": 1.703804221883594,
+            "qualified": 8,
+            "first": 0
+          },
+          "pyyjson": {
+            "geomean": 1.5076178975131675,
+            "qualified": 8,
+            "first": 0
+          },
+          "pysimdjson": {
+            "geomean": 2.153972908211062,
+            "qualified": 8,
+            "first": 0
+          },
+          "cysimdjson": {
+            "geomean": 1.9505190016510296,
+            "qualified": 8,
+            "first": 0
+          },
+          "yapic.json": {
+            "geomean": 2.0939522364633976,
+            "qualified": 8,
+            "first": 0
+          }
+        }
+      },
+      "packages": {
+        "cases": 29,
+        "first": 29,
+        "above_1.05": 29,
+        "within_5_percent": 0,
+        "below_0.95": 0,
+        "first_in_every_run": 29,
+        "first_by_run": [
+          29,
+          29,
+          29
+        ],
+        "geomean": 1.327858017398528,
+        "geomeans_by_run": [
+          1.3226519776119863,
+          1.3280071238277056,
+          1.2897676279795056
+        ],
+        "pairwise": {
+          "json": {
+            "geomean": 3.4355401107617833,
+            "qualified": 29,
+            "first": 0
+          },
+          "msgspec": {
+            "geomean": 1.4091537474591802,
+            "qualified": 29,
+            "first": 0
+          },
+          "orjson": {
+            "geomean": 1.400295272449479,
+            "qualified": 29,
+            "first": 0
+          },
+          "ujson": {
+            "geomean": 2.3243636883511645,
+            "qualified": 29,
+            "first": 0
+          },
+          "pydantic-core": {
+            "geomean": 2.3707786581201407,
+            "qualified": 29,
+            "first": 0
+          },
+          "jiter": {
+            "geomean": 1.5065991165687163,
+            "qualified": 29,
+            "first": 0
+          },
+          "python-rapidjson": {
+            "geomean": 3.088753165598605,
+            "qualified": 29,
+            "first": 0
+          },
+          "yyjson": {
+            "geomean": 1.960409503418794,
+            "qualified": 23,
+            "first": 0
+          },
+          "pyyjson": {
+            "geomean": 2.0094409703975966,
+            "qualified": 29,
+            "first": 0
+          },
+          "pysimdjson": {
+            "geomean": 2.1648421605754673,
+            "qualified": 29,
+            "first": 0
+          },
+          "cysimdjson": {
+            "geomean": 2.1459193100039293,
+            "qualified": 29,
+            "first": 0
+          },
+          "yapic.json": {
+            "geomean": 1.8712496323884351,
+            "qualified": 29,
+            "first": 0
+          }
+        }
+      },
+      "generated": {
+        "cases": 9,
+        "first": 9,
+        "above_1.05": 9,
+        "within_5_percent": 0,
+        "below_0.95": 0,
+        "first_in_every_run": 9,
+        "first_by_run": [
+          9,
+          9,
+          9
+        ],
+        "geomean": 1.2762105888228579,
+        "geomeans_by_run": [
+          1.308779540730787,
+          1.242631829546754,
+          1.2634153858927366
+        ],
+        "pairwise": {
+          "json": {
+            "geomean": 5.41829266723055,
+            "qualified": 9,
+            "first": 0
+          },
+          "msgspec": {
+            "geomean": 1.9580706082937962,
+            "qualified": 9,
+            "first": 0
+          },
+          "orjson": {
+            "geomean": 1.655158166165565,
+            "qualified": 9,
+            "first": 0
+          },
+          "ujson": {
+            "geomean": 2.4949475581372416,
+            "qualified": 9,
+            "first": 0
+          },
+          "pydantic-core": {
+            "geomean": 2.4404849496071397,
+            "qualified": 9,
+            "first": 0
+          },
+          "jiter": {
+            "geomean": 1.880406743136573,
+            "qualified": 9,
+            "first": 0
+          },
+          "python-rapidjson": {
+            "geomean": 4.62081249331688,
+            "qualified": 9,
+            "first": 0
+          },
+          "yyjson": {
+            "geomean": 2.0400134960949865,
+            "qualified": 5,
+            "first": 0
+          },
+          "pyyjson": {
+            "geomean": 2.2165317264535562,
+            "qualified": 9,
+            "first": 0
+          },
+          "pysimdjson": {
+            "geomean": 2.431151607816634,
+            "qualified": 9,
+            "first": 0
+          },
+          "cysimdjson": {
+            "geomean": 2.3690912080005027,
+            "qualified": 9,
+            "first": 0
+          },
+          "yapic.json": {
+            "geomean": 2.148484138085827,
+            "qualified": 9,
+            "first": 0
+          }
+        }
+      },
+      "simdjson": {
+        "cases": 30,
+        "first": 30,
+        "above_1.05": 29,
+        "within_5_percent": 1,
+        "below_0.95": 0,
+        "first_in_every_run": 29,
+        "first_by_run": [
+          29,
+          30,
+          30
+        ],
+        "geomean": 1.2934847187993739,
+        "geomeans_by_run": [
+          1.2834765660350382,
+          1.2914295829130595,
+          1.2781892889209234
+        ],
+        "pairwise": {
+          "json": {
+            "geomean": 3.802967319366832,
+            "qualified": 30,
+            "first": 0
+          },
+          "msgspec": {
+            "geomean": 1.4940121167265918,
+            "qualified": 30,
+            "first": 0
+          },
+          "orjson": {
+            "geomean": 1.3480986128949806,
+            "qualified": 30,
+            "first": 0
+          },
+          "ujson": {
+            "geomean": 2.2310512130428917,
+            "qualified": 30,
+            "first": 0
+          },
+          "pydantic-core": {
+            "geomean": 2.169172126711995,
+            "qualified": 30,
+            "first": 0
+          },
+          "jiter": {
+            "geomean": 1.5027733359088786,
+            "qualified": 30,
+            "first": 0
+          },
+          "python-rapidjson": {
+            "geomean": 3.276088934722484,
+            "qualified": 30,
+            "first": 0
+          },
+          "yyjson": {
+            "geomean": 1.77313510556447,
+            "qualified": 18,
+            "first": 0
+          },
+          "pyyjson": {
+            "geomean": 1.8805350990964051,
+            "qualified": 30,
+            "first": 0
+          },
+          "pysimdjson": {
+            "geomean": 2.0648866012016347,
+            "qualified": 30,
+            "first": 0
+          },
+          "cysimdjson": {
+            "geomean": 2.110467505505465,
+            "qualified": 30,
+            "first": 0
+          },
+          "yapic.json": {
+            "geomean": 1.9759881376422759,
+            "qualified": 30,
+            "first": 0
+          }
+        }
+      },
+      "public": {
+        "cases": 59,
+        "first": 59,
+        "above_1.05": 58,
+        "within_5_percent": 1,
+        "below_0.95": 0,
+        "first_in_every_run": 58,
+        "first_by_run": [
+          58,
+          59,
+          59
+        ],
+        "geomean": 1.3102674217747423,
+        "geomeans_by_run": [
+          1.3025851017632586,
+          1.3092807234989945,
+          1.2838672899176122
+        ],
+        "pairwise": {
+          "json": {
+            "geomean": 3.617701840492527,
+            "qualified": 59,
+            "first": 0
+          },
+          "msgspec": {
+            "geomean": 1.451681920061782,
+            "qualified": 59,
+            "first": 0
+          },
+          "orjson": {
+            "geomean": 1.3735068477708707,
+            "qualified": 59,
+            "first": 0
+          },
+          "ujson": {
+            "geomean": 2.276438959562669,
+            "qualified": 59,
+            "first": 0
+          },
+          "pydantic-core": {
+            "geomean": 2.26602876742929,
+            "qualified": 59,
+            "first": 0
+          },
+          "jiter": {
+            "geomean": 1.5046525888085787,
+            "qualified": 59,
+            "first": 0
+          },
+          "python-rapidjson": {
+            "geomean": 3.1826300507458454,
+            "qualified": 59,
+            "first": 0
+          },
+          "yyjson": {
+            "geomean": 1.8758717944897692,
+            "qualified": 41,
+            "first": 0
+          },
+          "pyyjson": {
+            "geomean": 1.9428279062104783,
+            "qualified": 59,
+            "first": 0
+          },
+          "pysimdjson": {
+            "geomean": 2.113426936683073,
+            "qualified": 59,
+            "first": 0
+          },
+          "cysimdjson": {
+            "geomean": 2.1278191718660957,
+            "qualified": 59,
+            "first": 0
+          },
+          "yapic.json": {
+            "geomean": 1.923793603341014,
+            "qualified": 59,
+            "first": 0
+          }
+        }
+      },
+      "all": {
+        "cases": 68,
+        "first": 68,
+        "above_1.05": 67,
+        "within_5_percent": 1,
+        "below_0.95": 0,
+        "first_in_every_run": 67,
+        "first_by_run": [
+          67,
+          68,
+          68
+        ],
+        "geomean": 1.3057082345754703,
+        "geomeans_by_run": [
+          1.3034032675768776,
+          1.3002583334008653,
+          1.2811415260407628
+        ],
+        "pairwise": {
+          "json": {
+            "geomean": 3.816378197423977,
+            "qualified": 68,
+            "first": 0
+          },
+          "msgspec": {
+            "geomean": 1.5103292848237537,
+            "qualified": 68,
+            "first": 0
+          },
+          "orjson": {
+            "geomean": 1.4078376162116861,
+            "qualified": 68,
+            "first": 0
+          },
+          "ujson": {
+            "geomean": 2.3042222872930473,
+            "qualified": 68,
+            "first": 0
+          },
+          "pydantic-core": {
+            "geomean": 2.288382415096112,
+            "qualified": 68,
+            "first": 0
+          },
+          "jiter": {
+            "geomean": 1.5497086645794653,
+            "qualified": 68,
+            "first": 0
+          },
+          "python-rapidjson": {
+            "geomean": 3.343631132530955,
+            "qualified": 68,
+            "first": 0
+          },
+          "yyjson": {
+            "geomean": 1.8930536566434202,
+            "qualified": 46,
+            "first": 0
+          },
+          "pyyjson": {
+            "geomean": 1.9770159125187838,
+            "qualified": 68,
+            "first": 0
+          },
+          "pysimdjson": {
+            "geomean": 2.152968026152285,
+            "qualified": 68,
+            "first": 0
+          },
+          "cysimdjson": {
+            "geomean": 2.158284012219139,
+            "qualified": 68,
+            "first": 0
+          },
+          "yapic.json": {
+            "geomean": 1.952126393817995,
+            "qualified": 68,
+            "first": 0
+          }
+        }
+      }
+    }
+  },
+  "cp315": {
+    "versions": {
+      "jetjson": "0.1.4",
+      "json": "3.15.2",
+      "msgspec": "0.23.0",
+      "orjson": "3.13.0",
+      "ujson": "6.1.0",
+      "pydantic-core": "2.50.5",
+      "jiter": "0.21.0",
+      "python-rapidjson": "1.26",
+      "yyjson": "4.0.6",
+      "pyyjson": "0.2.0",
+      "pysimdjson": "8.0.0",
+      "cysimdjson": "26.27",
+      "yapic.json": "1.9.5"
+    },
+    "system": {
+      "python": "3.15.2 (main, Nov 11 2026, 00:19:20) [Clang 23.1.3 ]",
+      "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+      "cpu": "AMD EPYC 9V74 80-Core Processor",
+      "binary_sha256": "ff9ed02e84fba3f343d93576495c66fc52d773470e09edf175246cb5c09f6d28"
+    },
+    "corpus_revision": "4197c425e857f0ec38e89822fdd0bd9ea21f4daf",
+    "benchmark_sha256": {
+      "run.py": "622e0c7264e8d0e974f8f61491cdea36499505a3bfbbd77c82831a1d987e6555",
+      "cases.py": "5e7897fba2cb5e042b1f639d2721afe864422205f72c14aca8f3d491dd818b8e",
+      "sha256.json": "79197131e9c20009e28a82e64962695dc240f212750fbda966a4c06c71ebc285",
+      "small.json": "4be4631bc99688f3f6251bf68372a743365aacbd518a048fbb94da7404d8426f",
+      "packages.json": "9f173521020b1baac2464aebb8dc7c69fea20a9fe02fe392ec07d90e3083ec9f",
+      "requirements.txt": "45a282e0ba3dd8181f3a96156e72e0c9d8b72e6dcc8f409620e07fb49e552f4b"
+    },
+    "settings": {
+      "suite": "all",
+      "cpu": 4,
+      "text": false,
+      "gc": false,
+      "rounds": 35,
+      "target_bytes": 1250000,
+      "only": null,
+      "case": null
+    },
+    "seeds": [
+      [
+        "1234",
+        137
+      ],
+      [
+        "42",
+        173
+      ],
+      [
+        "8889",
+        211
+      ]
+    ],
+    "summary": {
+      "corpus": {
+        "cases": 22,
+        "first": 22,
+        "above_1.05": 22,
+        "within_5_percent": 0,
+        "below_0.95": 0,
+        "first_in_every_run": 22,
+        "first_by_run": [
+          22,
+          22,
+          22
+        ],
+        "geomean": 1.3301001594927508,
+        "geomeans_by_run": [
+          1.325019774125553,
+          1.2994945083423866,
+          1.2763559074940896
+        ],
+        "pairwise": {
+          "json": {
+            "geomean": 3.5742430124536604,
+            "qualified": 22,
+            "first": 0
+          },
+          "msgspec": {
+            "geomean": 1.5006852700580238,
+            "qualified": 22,
+            "first": 0
+          },
+          "orjson": {
+            "geomean": 1.3913557546995174,
+            "qualified": 22,
+            "first": 0
+          },
+          "ujson": {
+            "geomean": 2.3827677212765908,
+            "qualified": 22,
+            "first": 0
+          },
+          "pydantic-core": {
+            "geomean": 2.1091341341346905,
+            "qualified": 22,
+            "first": 0
+          },
+          "jiter": {
+            "geomean": 1.4745362938749669,
+            "qualified": 22,
+            "first": 0
+          },
+          "python-rapidjson": {
+            "geomean": 3.460213590850184,
+            "qualified": 22,
+            "first": 0
+          },
+          "yyjson": {
+            "geomean": 1.754405012840296,
+            "qualified": 10,
+            "first": 0
+          },
+          "pyyjson": {
+            "geomean": 2.0341527019486993,
+            "qualified": 22,
+            "first": 0
+          },
+          "pysimdjson": {
+            "geomean": 2.0915647195951452,
+            "qualified": 22,
+            "first": 0
+          },
+          "cysimdjson": {
+            "geomean": 2.163563499950496,
+            "qualified": 22,
+            "first": 0
+          },
+          "yapic.json": {
+            "geomean": 2.022184853180876,
+            "qualified": 22,
+            "first": 0
+          }
+        }
+      },
+      "small": {
+        "cases": 8,
+        "first": 8,
+        "above_1.05": 8,
+        "within_5_percent": 0,
+        "below_0.95": 0,
+        "first_in_every_run": 8,
+        "first_by_run": [
+          8,
+          8,
+          8
+        ],
+        "geomean": 1.223094589555065,
+        "geomeans_by_run": [
+          1.1894966340193052,
+          1.2521666322332148,
+          1.228962209328741
+        ],
+        "pairwise": {
+          "json": {
+            "geomean": 4.594956096725673,
+            "qualified": 8,
+            "first": 0
+          },
+          "msgspec": {
+            "geomean": 1.4448120350149292,
+            "qualified": 8,
+            "first": 0
+          },
+          "orjson": {
+            "geomean": 1.2782348473788023,
+            "qualified": 8,
+            "first": 0
+          },
+          "ujson": {
+            "geomean": 1.9093865748706873,
+            "qualified": 8,
+            "first": 0
+          },
+          "pydantic-core": {
+            "geomean": 2.0407590181084236,
+            "qualified": 8,
+            "first": 0
+          },
+          "jiter": {
+            "geomean": 1.3935201584910872,
+            "qualified": 8,
+            "first": 0
+          },
+          "python-rapidjson": {
+            "geomean": 3.0766802416830044,
+            "qualified": 8,
+            "first": 0
+          },
+          "yyjson": {
+            "geomean": 1.6315724614270415,
+            "qualified": 8,
+            "first": 0
+          },
+          "pyyjson": {
+            "geomean": 1.5980133125224454,
+            "qualified": 8,
+            "first": 0
+          },
+          "pysimdjson": {
+            "geomean": 2.271792005785372,
+            "qualified": 8,
+            "first": 0
+          },
+          "cysimdjson": {
+            "geomean": 1.9199645385989248,
+            "qualified": 8,
+            "first": 0
+          },
+          "yapic.json": {
+            "geomean": 2.109029096289409,
+            "qualified": 8,
+            "first": 0
+          }
+        }
+      },
+      "packages": {
+        "cases": 29,
+        "first": 29,
+        "above_1.05": 28,
+        "within_5_percent": 1,
+        "below_0.95": 0,
+        "first_in_every_run": 26,
+        "first_by_run": [
+          28,
+          29,
+          27
+        ],
+        "geomean": 1.3431238926258002,
+        "geomeans_by_run": [
+          1.3113007236450347,
+          1.3500738252011477,
+          1.2851211507137459
+        ],
+        "pairwise": {
+          "json": {
+            "geomean": 3.540970206679946,
+            "qualified": 29,
+            "first": 0
+          },
+          "msgspec": {
+            "geomean": 1.435956782911755,
+            "qualified": 29,
+            "first": 0
+          },
+          "orjson": {
+            "geomean": 1.4182107228144525,
+            "qualified": 29,
+            "first": 0
+          },
+          "ujson": {
+            "geomean": 2.391772126074501,
+            "qualified": 29,
+            "first": 0
+          },
+          "pydantic-core": {
+            "geomean": 2.281908357707158,
+            "qualified": 29,
+            "first": 0
+          },
+          "jiter": {
+            "geomean": 1.4301667073399855,
+            "qualified": 29,
+            "first": 0
+          },
+          "python-rapidjson": {
+            "geomean": 3.3902501252527784,
+            "qualified": 29,
+            "first": 0
+          },
+          "yyjson": {
+            "geomean": 1.9911284197861543,
+            "qualified": 23,
+            "first": 0
+          },
+          "pyyjson": {
+            "geomean": 2.1780325140940895,
+            "qualified": 29,
+            "first": 0
+          },
+          "pysimdjson": {
+            "geomean": 2.322527306193257,
+            "qualified": 29,
+            "first": 0
+          },
+          "cysimdjson": {
+            "geomean": 2.2241833073497506,
+            "qualified": 29,
+            "first": 0
+          },
+          "yapic.json": {
+            "geomean": 1.9742056696791892,
+            "qualified": 29,
+            "first": 0
+          }
+        }
+      },
+      "generated": {
+        "cases": 9,
+        "first": 9,
+        "above_1.05": 8,
+        "within_5_percent": 1,
+        "below_0.95": 0,
+        "first_in_every_run": 8,
+        "first_by_run": [
+          8,
+          9,
+          9
+        ],
+        "geomean": 1.2347454281267225,
+        "geomeans_by_run": [
+          1.2470820114489414,
+          1.2231883966402242,
+          1.2269988361858517
+        ],
+        "pairwise": {
+          "json": {
+            "geomean": 5.058620293138576,
+            "qualified": 9,
+            "first": 0
+          },
+          "msgspec": {
+            "geomean": 1.8568933240392937,
+            "qualified": 9,
+            "first": 0
+          },
+          "orjson": {
+            "geomean": 1.6357166483408798,
+            "qualified": 9,
+            "first": 0
+          },
+          "ujson": {
+            "geomean": 2.391598261308614,
+            "qualified": 9,
+            "first": 0
+          },
+          "pydantic-core": {
+            "geomean": 2.2785296435432314,
+            "qualified": 9,
+            "first": 0
+          },
+          "jiter": {
+            "geomean": 1.714909145654869,
+            "qualified": 9,
+            "first": 0
+          },
+          "python-rapidjson": {
+            "geomean": 4.599341466655267,
+            "qualified": 9,
+            "first": 0
+          },
+          "yyjson": {
+            "geomean": 1.9960882381776819,
+            "qualified": 5,
+            "first": 0
+          },
+          "pyyjson": {
+            "geomean": 2.050504536088391,
+            "qualified": 9,
+            "first": 0
+          },
+          "pysimdjson": {
+            "geomean": 2.2941245703975914,
+            "qualified": 9,
+            "first": 0
+          },
+          "cysimdjson": {
+            "geomean": 2.199438115806698,
+            "qualified": 9,
+            "first": 0
+          },
+          "yapic.json": {
+            "geomean": 2.2059931382143936,
+            "qualified": 9,
+            "first": 0
+          }
+        }
+      },
+      "simdjson": {
+        "cases": 30,
+        "first": 30,
+        "above_1.05": 30,
+        "within_5_percent": 0,
+        "below_0.95": 0,
+        "first_in_every_run": 30,
+        "first_by_run": [
+          30,
+          30,
+          30
+        ],
+        "geomean": 1.3006822054749119,
+        "geomeans_by_run": [
+          1.2874387847667401,
+          1.2867015653788465,
+          1.263541728252546
+        ],
+        "pairwise": {
+          "json": {
+            "geomean": 3.8218768357409023,
+            "qualified": 30,
+            "first": 0
+          },
+          "msgspec": {
+            "geomean": 1.4855778472613679,
+            "qualified": 30,
+            "first": 0
+          },
+          "orjson": {
+            "geomean": 1.360246172331211,
+            "qualified": 30,
+            "first": 0
+          },
+          "ujson": {
+            "geomean": 2.2461130782575705,
+            "qualified": 30,
+            "first": 0
+          },
+          "pydantic-core": {
+            "geomean": 2.090679881532154,
+            "qualified": 30,
+            "first": 0
+          },
+          "jiter": {
+            "geomean": 1.4524823944673162,
+            "qualified": 30,
+            "first": 0
+          },
+          "python-rapidjson": {
+            "geomean": 3.35349319124784,
+            "qualified": 30,
+            "first": 0
+          },
+          "yyjson": {
+            "geomean": 1.6987106836307642,
+            "qualified": 18,
+            "first": 0
+          },
+          "pyyjson": {
+            "geomean": 1.9073748103295551,
+            "qualified": 30,
+            "first": 0
+          },
+          "pysimdjson": {
+            "geomean": 2.1381782626709445,
+            "qualified": 30,
+            "first": 0
+          },
+          "cysimdjson": {
+            "geomean": 2.09573288988118,
+            "qualified": 30,
+            "first": 0
+          },
+          "yapic.json": {
+            "geomean": 2.0449874381973965,
+            "qualified": 30,
+            "first": 0
+          }
+        }
+      },
+      "public": {
+        "cases": 59,
+        "first": 59,
+        "above_1.05": 58,
+        "within_5_percent": 1,
+        "below_0.95": 0,
+        "first_in_every_run": 56,
+        "first_by_run": [
+          58,
+          59,
+          57
+        ],
+        "geomean": 1.3213730953590788,
+        "geomeans_by_run": [
+          1.2991127760085033,
+          1.3174699761157067,
+          1.274102899491851
+        ],
+        "pairwise": {
+          "json": {
+            "geomean": 3.6811240216060006,
+            "qualified": 59,
+            "first": 0
+          },
+          "msgspec": {
+            "geomean": 1.460977159355479,
+            "qualified": 59,
+            "first": 0
+          },
+          "orjson": {
+            "geomean": 1.388434996042814,
+            "qualified": 59,
+            "first": 0
+          },
+          "ujson": {
+            "geomean": 2.3165647981041566,
+            "qualified": 59,
+            "first": 0
+          },
+          "pydantic-core": {
+            "geomean": 2.182582885026577,
+            "qualified": 59,
+            "first": 0
+          },
+          "jiter": {
+            "geomean": 1.4414704882045724,
+            "qualified": 59,
+            "first": 0
+          },
+          "python-rapidjson": {
+            "geomean": 3.3715100882313647,
+            "qualified": 59,
+            "first": 0
+          },
+          "yyjson": {
+            "geomean": 1.8570150920246844,
+            "qualified": 41,
+            "first": 0
+          },
+          "pyyjson": {
+            "geomean": 2.0359252340269136,
+            "qualified": 59,
+            "first": 0
+          },
+          "pysimdjson": {
+            "geomean": 2.2268860194009035,
+            "qualified": 59,
+            "first": 0
+          },
+          "cysimdjson": {
+            "geomean": 2.1579149081268425,
+            "qualified": 59,
+            "first": 0
+          },
+          "yapic.json": {
+            "geomean": 2.0098848004244263,
+            "qualified": 59,
+            "first": 0
+          }
+        }
+      },
+      "all": {
+        "cases": 68,
+        "first": 68,
+        "above_1.05": 66,
+        "within_5_percent": 2,
+        "below_0.95": 0,
+        "first_in_every_run": 64,
+        "first_by_run": [
+          66,
+          68,
+          66
+        ],
+        "geomean": 1.3095676132394847,
+        "geomeans_by_run": [
+          1.2921036274299356,
+          1.3045859350680005,
+          1.2677661834613738
+        ],
+        "pairwise": {
+          "json": {
+            "geomean": 3.8392994721617035,
+            "qualified": 68,
+            "first": 0
+          },
+          "msgspec": {
+            "geomean": 1.508089543092787,
+            "qualified": 68,
+            "first": 0
+          },
+          "orjson": {
+            "geomean": 1.4188835963576447,
+            "qualified": 68,
+            "first": 0
+          },
+          "ujson": {
+            "geomean": 2.326358903380421,
+            "qualified": 68,
+            "first": 0
+          },
+          "pydantic-core": {
+            "geomean": 2.1950459674478338,
+            "qualified": 68,
+            "first": 0
+          },
+          "jiter": {
+            "geomean": 1.4749926195989667,
+            "qualified": 68,
+            "first": 0
+          },
+          "python-rapidjson": {
+            "geomean": 3.51297502490746,
+            "qualified": 68,
+            "first": 0
+          },
+          "yyjson": {
+            "geomean": 1.8716498189347215,
+            "qualified": 46,
+            "first": 0
+          },
+          "pyyjson": {
+            "geomean": 2.0378488795487013,
+            "qualified": 68,
+            "first": 0
+          },
+          "pysimdjson": {
+            "geomean": 2.2356708145961965,
+            "qualified": 68,
+            "first": 0
+          },
+          "cysimdjson": {
+            "geomean": 2.163365291979956,
+            "qualified": 68,
+            "first": 0
+          },
+          "yapic.json": {
+            "geomean": 2.034804039929728,
+            "qualified": 68,
+            "first": 0
+          }
+        }
+      }
+    }
+  }
+}
